@@ -6,6 +6,7 @@ import LocationToggle from "@/components/LocationToggle";
 import ScrollAnimations from "@/components/ScrollAnimations";
 import Footer from "@/components/Footer";
 import PageJsonLd from "@/components/PageJsonLd";
+import MindAxisGlobalTracker from "@/components/MindAxisGlobalTracker";
 
 const inter = Inter({ subsets: ["latin"] });
 const playfair = Playfair_Display({ subsets: ["latin"], weight: ["400", "600", "700"], variable: '--font-playfair' });
@@ -52,6 +53,7 @@ export default function RootLayout({ children }) {
         <LocationToggle />
         <Footer />
         <FloatingButtons />
+        <MindAxisGlobalTracker />
       </body>
     </html>
   );

@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { useSearchParams } from 'next/navigation';
+import { submitWebsiteEnquiry } from '@/lib/mindaxisCrm';
 
 export default function ContactForm() {
   const searchParams = useSearchParams();
@@ -20,6 +21,9 @@ export default function ContactForm() {
   const [touched, setTouched] = useState({});
   const [selectedProduct, setSelectedProduct] = useState(productParam);
   const [submitted, setSubmitted] = useState(false);
+  const [submittedDetails, setSubmittedDetails] = useState(null);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
 
   useEffect(() => {
     if (productParam) {
@@ -127,8 +131,11 @@ export default function ContactForm() {
     setErrors((prev) => ({ ...prev, [name]: err }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
+    if (isSubmitting) return;
+
+    setSubmitError('');
 
     // Mark all fields as touched
     const allTouched = {
@@ -144,8 +151,46 @@ export default function ContactForm() {
     const validationErrors = validateAll();
     setErrors(validationErrors);
 
-    if (Object.keys(validationErrors).length === 0) {
+    if (Object.keys(validationErrors).length > 0) {
+      return;
+    }
+
+    setIsSubmitting(true);
+    try {
+      await submitWebsiteEnquiry({
+        name: formData.fullName,
+        phoneNumber: formData.phone,
+        email: formData.email,
+        message: formData.message,
+        extraFields: [
+          { label: 'Subject', value: formData.subject },
+          { label: 'Address', value: formData.address },
+          { label: 'Selected Machine', value: selectedProduct }
+        ]
+      });
+
+      setSubmittedDetails({
+        fullName: formData.fullName.trim(),
+        subject: formData.subject.trim(),
+        phone: formData.phone.trim(),
+        email: formData.email.trim()
+      });
+      setFormData({
+        fullName: '',
+        email: '',
+        phone: '',
+        address: '',
+        subject: '',
+        message: ''
+      });
+      setErrors({});
+      setTouched({});
+      setSelectedProduct('');
       setSubmitted(true);
+    } catch {
+      setSubmitError('Unable to submit your enquiry at the moment. Please try again.');
+    } finally {
+      setIsSubmitting(false);
     }
   };
 
@@ -161,6 +206,8 @@ export default function ContactForm() {
     setErrors({});
     setTouched({});
     setSelectedProduct('');
+    setSubmittedDetails(null);
+    setSubmitError('');
     setSubmitted(false);
   };
 
@@ -220,7 +267,7 @@ export default function ContactForm() {
             Inquiry Submitted Successfully!
           </h4>
           <p style={{ fontSize: '0.95rem', margin: '0 auto 1.5rem', maxWidth: '420px', lineHeight: 1.6, color: '#047857' }}>
-            Thank you, <strong>{formData.fullName}</strong>. We have received your inquiry regarding <strong>{formData.subject}</strong>. Our engineering team in Pune will contact you at <strong>{formData.phone}</strong> or <strong>{formData.email}</strong> shortly.
+            Thank you, <strong>{submittedDetails?.fullName || 'Customer'}</strong>! Your enquiry has been submitted successfully{submittedDetails?.subject ? <> regarding <strong>{submittedDetails.subject}</strong></> : ''}. Our engineering team in Pune will contact you at <strong>{submittedDetails?.phone}</strong> or <strong>{submittedDetails?.email}</strong> shortly.
           </p>
           <button
             type="button"
@@ -389,8 +436,49 @@ export default function ContactForm() {
             )}
           </div>
 
-          <button type="submit" className="btn btn-primary w-100" style={{ padding: '13px', fontSize: '1rem', fontWeight: 700, letterSpacing: '0.5px' }}>
-            <i className="fas fa-paper-plane" style={{ marginRight: '8px' }}></i> Send Inquiry
+          {submitError && (
+            <div
+              role="alert"
+              style={{
+                backgroundColor: '#fef2f2',
+                border: '1px solid #fecaca',
+                color: '#b91c1c',
+                borderRadius: '8px',
+                padding: '10px 14px',
+                marginBottom: '1rem',
+                fontSize: '0.88rem',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '8px'
+              }}
+            >
+              <i className="fas fa-exclamation-triangle"></i>
+              <span>{submitError}</span>
+            </div>
+          )}
+
+          <button
+            type="submit"
+            disabled={isSubmitting}
+            className="btn btn-primary w-100"
+            style={{
+              padding: '13px',
+              fontSize: '1rem',
+              fontWeight: 700,
+              letterSpacing: '0.5px',
+              opacity: isSubmitting ? 0.75 : 1,
+              cursor: isSubmitting ? 'not-allowed' : 'pointer'
+            }}
+          >
+            {isSubmitting ? (
+              <>
+                <i className="fas fa-spinner fa-spin" style={{ marginRight: '8px' }}></i> Sending Inquiry...
+              </>
+            ) : (
+              <>
+                <i className="fas fa-paper-plane" style={{ marginRight: '8px' }}></i> Send Inquiry
+              </>
+            )}
           </button>
           <p className="privacy-note" style={{ textAlign: 'center', marginTop: '1rem', fontSize: '0.82rem', color: '#94a3b8' }}>
             <i className="fas fa-lock" style={{ marginRight: '5px' }}></i> All fields marked with <span style={{ color: '#ef4444' }}>*</span> are compulsory. Your information is safe.

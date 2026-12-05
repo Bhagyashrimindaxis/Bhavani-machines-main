@@ -29,6 +29,7 @@ export default function Footer() {
             <ul>
               <li><Link href="/"><i className="fas fa-angle-right"></i> Home</Link></li>
               <li><Link href="/about"><i className="fas fa-angle-right"></i> About Us</Link></li>
+              <li><Link href="/customer-reviews"><i className="fas fa-angle-right"></i> Customer Reviews</Link></li>
               <li><Link href="/products"><i className="fas fa-angle-right"></i> Products</Link></li>
               <li><Link href="/gallery"><i className="fas fa-angle-right"></i> Gallery</Link></li>
               <li><Link href="/contact"><i className="fas fa-angle-right"></i> Contact Us</Link></li>

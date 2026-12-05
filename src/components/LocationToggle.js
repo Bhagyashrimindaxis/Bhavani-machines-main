@@ -29,7 +29,9 @@ export default function LocationToggle() {
     pathname === '/contact' ||
     pathname === '/contact/' ||
     pathname === '/gallery' ||
-    pathname === '/gallery/';
+    pathname === '/gallery/' ||
+    pathname === '/customer-reviews' ||
+    pathname === '/customer-reviews/';
 
   if (isNonProductPage) {
     return null;

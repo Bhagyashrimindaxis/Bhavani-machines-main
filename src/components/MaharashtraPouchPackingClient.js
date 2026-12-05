@@ -36,8 +36,32 @@ const machineImages = [
   }
 ];
 
+const faqs = [
+  {
+    q: '1. What products can an automatic pouch packing machine handle?',
+    a: 'The 100 Series suits non-sticky solid particles and powders, such as flour, rice and grains, coffee beans, seeds, nuts, dry fruits and small components.',
+  },
+  {
+    q: '2. Which pouch sealing styles are available?',
+    a: 'Centre sealing, side sealing and 4-side sealing are available, and bag formers can be changed to suit different pouch sizes.',
+  },
+  {
+    q: '3. Should I choose an electric or pneumatic drive?',
+    a: "Electric needs no air supply, while pneumatic uses compressed air. Share your workshop set-up with our team and they'll recommend the better fit.",
+  },
+  {
+    q: '4. How many pouches can the machine make per minute?',
+    a: 'The 100 Series runs at roughly 10 to 25 bags a minute, depending on the model. Higher series are available for greater output.',
+  },
+  {
+    q: '5. Can the machine be customized for my product?',
+    a: "Yes. We build machines to match production requirements, so share your product, pouch size and filling range and we'll advise what suits you.",
+  },
+];
+
 export default function MaharashtraPouchPackingClient() {
   const [selectedImage, setSelectedImage] = useState(machineImages[0]);
+  const [openFaqIndex, setOpenFaqIndex] = useState(0);
 
   return (
     <div className="product-page maharashtra-pouch-page">
@@ -52,10 +76,9 @@ export default function MaharashtraPouchPackingClient() {
           </nav>
 
           <div className="location-hero-inner">
-            {/* Centered H1 */}
-            <h1 className="location-hero-title">
-              Automatic Pouch Packing Machine Manufacturer in <span className="location-highlight">Maharashtra</span>
-            </h1>
+            <p className="location-hero-title">
+              Automatic Pouch Packing Machine
+            </p>
           </div>
         </div>
       </section>
@@ -63,14 +86,27 @@ export default function MaharashtraPouchPackingClient() {
       {/* Main Content Container */}
       <main className="siddhi-layout-main">
         <div className="siddhi-card">
-          
+          <h1
+            className="siddhi-h2"
+            style={{
+              textAlign: 'center',
+              background: '#f8fafc',
+              borderBottom: '3px solid var(--primary-color, #d31224)',
+              borderRadius: '8px',
+              padding: '0.9rem 1.25rem',
+              marginBottom: '1.75rem',
+            }}
+          >
+            Automatic Pouch Packing Machine Manufacturer in Maharashtra
+          </h1>
+
           {/* Top 2-Column Product Showcase Row */}
           <div className="siddhi-top-grid">
             <div>
               <div className="siddhi-img-box">
-                <img 
+                <img
                   key={selectedImage.id}
-                  src={selectedImage.src} 
+                  src={selectedImage.src}
                   alt={selectedImage.alt}
                   title={selectedImage.alt}
                 />
@@ -88,10 +124,10 @@ export default function MaharashtraPouchPackingClient() {
                       className={`siddhi-thumb-btn ${isActive ? 'active' : ''}`}
                       title={img.name}
                     >
-                      <img 
-                        src={img.src} 
-                        alt={img.name} title={img.name} 
-                        style={{ width: '100%', height: '36px', objectFit: 'contain' }} 
+                      <img
+                        src={img.src}
+                        alt={img.name} title={img.name}
+                        style={{ width: '100%', height: '36px', objectFit: 'contain' }}
                       />
                       <span style={{ fontSize: '0.65rem', fontWeight: 600, color: isActive ? '#d31224' : '#64748b', whiteSpace: 'nowrap' }}>
                         {img.name}
@@ -100,20 +136,74 @@ export default function MaharashtraPouchPackingClient() {
                   );
                 })}
               </div>
+
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: '1fr 1fr',
+                  gap: '10px',
+                  marginTop: '12px',
+                }}
+              >
+                <a
+                  href="https://wa.me/917517950451?text=Hello%20Bhawani%20Machines%2C%20I%20would%20like%20to%20enquire%20about%20Automatic%20Pouch%20Packing%20Machine%20in%20Maharashtra."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    backgroundColor: '#25d366',
+                    color: '#ffffff',
+                    padding: '0.68rem 0.75rem',
+                    borderRadius: '6px',
+                    fontWeight: 700,
+                    fontSize: '0.9rem',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '7px',
+                    textDecoration: 'none',
+                  }}
+                >
+                  <i className="fab fa-whatsapp"></i>
+                  WhatsApp Now
+                </a>
+                <Link
+                  href="/contact"
+                  style={{
+                    backgroundColor: 'var(--primary-color, #d31224)',
+                    color: '#ffffff',
+                    padding: '0.68rem 0.75rem',
+                    borderRadius: '6px',
+                    fontWeight: 700,
+                    fontSize: '0.9rem',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '7px',
+                    textDecoration: 'none',
+                  }}
+                >
+                  <i className="fas fa-envelope"></i>
+                  Send Enquiry
+                </Link>
+              </div>
             </div>
 
             <div>
-              <h2 className="siddhi-h2">
-                Automatic Pouch Packing Machine
-              </h2>
               <p className="siddhi-p">
-                Three problems turn up in almost every manual packing room: weights that vary from pack to pack, output that depends on how many people turn up, and pouches that don&#39;t always seal properly. An automatic pouch packing machine is built to fix all three, by forming, filling and sealing each pack the same way every time.
+                Bhawani Machines is a trusted automatic pouch packing machine manufacturer in Maharashtra. We are a supplier of pouch packaging machines or a pouch filling and sealing machine in Maharashtra, building form fill seal machines at our Pune factory since 2021. Food packers, traders and small workshops use our automatic particle filling machines to pack flour, rice, grains, coffee beans, seeds, dry fruits and small components with steady weights. As manufacturer, supplier and trader, we handle your order directly, from the first enquiry to after-sales support.
               </p>
               <p className="siddhi-p" style={{ marginBottom: 0 }}>
-                At Bhawani Machines in Pune, we build packaging machinery for food and product businesses. Our automatic pouch packing range runs from the 100 Series up to the 5000 Series, plus a Four Head Series, and as manufacturer, supplier and trader we serve customers across Maharashtra and the rest of India, having started in 2021.
+                Compared with hand packing, an automatic pouch filling machine and pouch packaging machines gives you even pack weights, a predictable output per minute and cleaner seals that hold up in transit. One operator can run the whole cycle. Whether you pack in Pune, Nashik or Kolhapur, we supply and deliver from our factory. Share your product and pouch size, and we will suggest the right series.
               </p>
             </div>
           </div>
+
+          <h2 className="siddhi-h3">
+            Automatic Pouch Packaging Machines Dealer, Distributor in Maharashtra
+          </h2>
+          <p className="siddhi-p">
+            Many buyers look for a dealer or distributor because they want a machine that is easy to buy and easy to get support for. We supply and deliver from our factory in Pune, so there is no middle layer between you and the people who build the machine. That keeps advice honest. If a 100 Series will do the job, we will say so, and if your volume needs a four-head model, we will say that too. Food processing is strong across the Pune&#8211;Chakan belt, Nashik and the sugar-and-jaggery districts of Satara and Kolhapur, and we regularly dispatch to buyers in these areas.
+          </p>
 
           {/* What Is an Automatic Pouch Packing Machine? */}
           <h3 className="siddhi-h3">
@@ -125,6 +215,113 @@ export default function MaharashtraPouchPackingClient() {
           <p className="siddhi-p">
             The 100 Series, for example, handles non-sticky solid particles and powders, and is controlled by a microchip computer with a high-precision sensor for accurate dosing. Larger series are available for higher output, so the machine can grow with the business.
           </p>
+
+          {/* Types of Automatic Pouch Packing Machine */}
+          <h3 className="siddhi-h3">
+            Types of Automatic Pouch Packing Machine
+          </h3>
+          <p className="siddhi-p">
+            We build five series. They are listed below from the smallest fill weight to the largest, with the four-head model at the end for faster lines.
+          </p>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Pouch Packing Machine - 100 Series (AGS-100, AGD-100)</h4>
+            <p className="siddhi-p">
+              This is the starting point for small packers. The single-head model fills 1 to 100 g, and the double-head AGD-100 fills two pouches at once. You can pick electric (1 KW) or pneumatic (500 W) drive and a straight or pulling frame. Speed is about 10 to 25 bags a minute, depending on the version. It suits masala-size portions, seeds, dry fruits and small components.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Pouch Packaging Machine - 500 Series (AGS-500, AGD-500)</h4>
+            <p className="siddhi-p">
+              Step up to this series when your packs reach 250 g or 500 g. The single head fills 5 to 500 g, with a film width up to 340 mm and a sealing length up to 270 mm. Speed ranges from 5 to 18 bags a minute on single-head models, and up to 25 on the double head. Rice, grains, coffee beans and nuts pack well here.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Pouch Packing Machines - 1000 Series (AGS-1000, AGS-1000D)</h4>
+            <p className="siddhi-p">
+              Built for 1 kg retail packs. It fills 100 to 1000 g per head, makes centre-sealed pouches and takes film up to 420 mm wide. Output is 6 to 18 bags a minute, depending on drive and head count. A mill or grain trader packing atta, rice or pulses for shops will find this series a steady, practical fit.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Pouch Packaging Machines - 5000 Series (AGS-5000P)</h4>
+            <p className="siddhi-p">
+              This is our largest model, made for bulk bags. It fills 100 to 5000 g, runs on pneumatic power at 0.5 to 0.7 MPa and handles film up to 550 mm wide. Speed is 5 to 12 bags a minute, depending on the product, and it works with a conveyor. Choose it if you sell 5 kg packs to wholesalers or institutional buyers.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Four Head Pouch Packing Machines (AGF-100, AGF-1000)</h4>
+            <p className="siddhi-p">
+              Four filling heads work together on one machine. The AGF-100 fills 1 to 100 g per head at 25 to 40 bags a minute. The AGF-1000 fills 100 to 1000 g per head at 25 to 35 bags a minute. Both are pneumatic. This series suits packers with high daily volumes who want more output without adding a second machine.
+            </p>
+          </div>
+
+          <p className="siddhi-p">
+            <strong>How to choose:</strong> Start with your pack weight, then your daily target. Small packs at modest volume suit the 100 Series. Retail packs of 500 g to 1 kg suit the 500 or 1000 Series. Bulk packs suit the 5000 Series, and very high volume suits the four-head models.
+          </p>
+          <p className="siddhi-p">
+            <strong>Other types in the market:</strong> This is a general market comparison, not a company offer. Some packers use multihead weigher systems for light, bulky snacks. Others use rotary machines that fill ready-made pouches, which suits zipper or stand-up pouches. Both cost more than the form fill seal machines we build. Our machines are made for non-sticky solid particles and powders.
+          </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+          <h4 className="siddhi-h4">Installation steps</h4>
+          <ul className="siddhi-list">
+            <li>Place the machine on a level, firm floor with free space around it for film loading and servicing.</li>
+            <li>Connect a 220V, 50Hz supply. For pneumatic models, connect clean, dry compressed air within the stated pressure range.</li>
+            <li>Fit the bag former that matches your film width and pouch size, then load the film roll.</li>
+            <li>Run a few test cycles, check the weight and seal quality, and adjust the settings before starting production.</li>
+          </ul>
+
+          <h4 className="siddhi-h4">Maintenance tips</h4>
+          <ul className="siddhi-list">
+            <li>Wipe the filling area and sealing jaws after every shift so product residue does not build up.</li>
+            <li>Check film tension, sealing temperature and the air supply regularly. Humid monsoon weeks can affect film and seals, so watch your pouches more closely in that period.</li>
+            <li>Keep a record of weight checks, so any drift is caught early.</li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Switch off the power and release the air pressure before cleaning or changing the bag former, and keep hands clear of the sealing jaws while the machine is running.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Ready to move from hand packing to an automatic line? Tell us your product, pouch size and daily output, and our team will suggest the right series and share the details.
+          </p>
+          <ul className="siddhi-list">
+            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
+          </ul>
+          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
+            <Link
+              href="/contact"
+              style={{
+                backgroundColor: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.65rem 1.4rem',
+                borderRadius: '6px',
+                fontWeight: 700,
+                fontSize: '0.95rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                textDecoration: 'none',
+              }}
+            >
+              Contact Us
+              <i className="fas fa-arrow-right"></i>
+            </Link>
+          </div>
 
           {/* Why Choose Automatic Pouch Packing Machines From Bhawani Machines? */}
           <h3 className="siddhi-h3">
@@ -290,55 +487,75 @@ export default function MaharashtraPouchPackingClient() {
 
 
           {/* Frequently Asked Questions */}
-          <h3 className="siddhi-h3">
-            Frequently Asked Questions
+          <h3
+            className="siddhi-h3"
+            style={{
+              backgroundColor: '#f8fafc',
+              borderLeft: '4px solid var(--primary-color, #d31224)',
+              padding: '0.65rem 1rem',
+              borderRadius: '4px',
+              marginBottom: '1rem',
+            }}
+          >
+            Frequently Asked Questions &#8211; FAQ
           </h3>
 
-          <div style={{ marginTop: '1rem' }}>
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q1. What products can an automatic pouch packing machine handle?
-              </h4>
-              <p className="siddhi-faq-a">
-                The 100 Series suits non-sticky solid particles and powders, such as flour, rice and grains, coffee beans, seeds, nuts, dry fruits and small components.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q2. Which pouch sealing styles are available?
-              </h4>
-              <p className="siddhi-faq-a">
-                Centre sealing, side sealing and 4-side sealing are available, and bag formers can be changed to suit different pouch sizes.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q3. Should I choose an electric or pneumatic drive?
-              </h4>
-              <p className="siddhi-faq-a">
-                Electric needs no air supply, while pneumatic uses compressed air. Share your workshop set-up with our team and they&#39;ll recommend the better fit.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q4. How many pouches can the machine make per minute?
-              </h4>
-              <p className="siddhi-faq-a">
-                The 100 Series runs at roughly 10 to 25 bags a minute, depending on the model. Higher series are available for greater output.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q5. Can the machine be customized for my product?
-              </h4>
-              <p className="siddhi-faq-a">
-                Yes. We build machines to match production requirements, so share your product, pouch size and filling range and we&#39;ll advise what suits you.
-              </p>
-            </div>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginTop: '1rem' }}>
+            {faqs.map((faq, idx) => {
+              const isOpen = openFaqIndex === idx;
+              return (
+                <div
+                  key={faq.q}
+                  style={{
+                    border: `1px solid ${isOpen ? 'var(--primary-color, #d31224)' : '#e2e8f0'}`,
+                    borderRadius: '8px',
+                    backgroundColor: '#ffffff',
+                    overflow: 'hidden',
+                    transition: 'border-color 0.2s ease',
+                  }}
+                >
+                  <button
+                    type="button"
+                    onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
+                    aria-expanded={isOpen}
+                    style={{
+                      width: '100%',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'space-between',
+                      gap: '1rem',
+                      padding: '1rem 1.25rem',
+                      background: 'transparent',
+                      border: 'none',
+                      textAlign: 'left',
+                      cursor: 'pointer',
+                      fontSize: '1.02rem',
+                      fontWeight: 700,
+                      color: '#071b2f',
+                    }}
+                  >
+                    <span>{faq.q}</span>
+                    <i
+                      className="fas fa-chevron-down"
+                      style={{
+                        color: 'var(--primary-color, #d31224)',
+                        fontSize: '0.9rem',
+                        transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                        transition: 'transform 0.2s ease',
+                        flexShrink: 0,
+                      }}
+                    ></i>
+                  </button>
+                  {isOpen && (
+                    <div style={{ padding: '0 1.25rem 1.1rem' }}>
+                      <p className="siddhi-faq-a" style={{ margin: 0 }}>
+                        {faq.a}
+                      </p>
+                    </div>
+                  )}
+                </div>
+              );
+            })}
           </div>
 
         </div>

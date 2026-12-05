@@ -19,7 +19,7 @@
 html,
 body {
   max-width: 100vw;
-  overflow-x: hidden;
+  overflow-x: clip;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   background-color: var(--bg-color);
   color: var(--text-color);
@@ -4086,15 +4086,16 @@ html {
    SIDDHIVINAYAK-STYLE STRUCTURED INDUSTRIAL LOCATION PAGE
    ======================================================== */
 .siddhi-layout-main {
-  max-width: 1140px;
+  width: 100%;
+  max-width: 100%;
   margin: 0 auto;
-  padding: 2.5rem 1.25rem 4rem;
+  padding: 2rem 2.5% 4rem;
 }
 
 .siddhi-card {
   background: #ffffff;
   border-radius: 12px;
-  padding: 2.5rem 3rem;
+  padding: 2.25rem 2.5rem;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
   border: 1px solid #eef2f6;
   color: #334155;
@@ -4131,14 +4132,20 @@ html {
   object-fit: contain;
 }
 
+.siddhi-top-grid > div {
+  min-width: 0;
+}
+
 .siddhi-thumbs-row {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 6px;
   margin-top: 10px;
 }
 
 .siddhi-thumb-btn {
+  min-width: 0;
+  overflow: hidden;
   background: #f8fafc;
   border: 1px solid #e2e8f0;
   border-radius: 6px;
@@ -4149,6 +4156,13 @@ html {
   align-items: center;
   gap: 2px;
   transition: all 0.2s ease;
+}
+
+.siddhi-thumb-btn span {
+  white-space: normal !important;
+  text-align: center;
+  line-height: 1.2;
+  word-break: break-word;
 }
 
 .siddhi-thumb-btn.active {
