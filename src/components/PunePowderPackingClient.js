@@ -30,8 +30,32 @@ const machineImages = [
   }
 ];
 
+const faqs = [
+  {
+    q: 'Do you make powder packing machines in Pune?',
+    a: 'Yes. We build the APF Series in Pune and supply to businesses in the city and nearby areas.'
+  },
+  {
+    q: 'Which model should I choose?',
+    a: 'It depends on your pack size. APF-100 fills 3 to 100 g, APF-250 fills 5 to 250 g and APF-1000 fills 100 to 1000 g. Tell us your usual pack and we will suggest the right one.'
+  },
+  {
+    q: 'What powders can it pack?',
+    a: 'Spices, flour, milk powder, cocoa powder, chemical powder and paint powder are all suitable.'
+  },
+  {
+    q: 'Can I change the pack weight and pouch size?',
+    a: 'Yes. Pack weight, bag length and speed can be adjusted, and you can fit a different bag former to run another pouch width.'
+  },
+  {
+    q: 'Do you help with installation and training?',
+    a: 'Yes. Our team gives installation guidance and operator training, and stays in touch for service after delivery.'
+  }
+];
+
 export default function PunePowderPackingClient() {
   const [selectedImage, setSelectedImage] = useState(machineImages[0]);
+  const [openFaqIndex, setOpenFaqIndex] = useState(0);
 
   return (
     <div className="product-page pune-powder-packing-page">
@@ -46,10 +70,9 @@ export default function PunePowderPackingClient() {
           </nav>
 
           <div className="location-hero-inner">
-            {/* Centered H1 */}
-            <h1 className="location-hero-title">
-              Powder Packing Machine Manufacturer in <span className="location-highlight">Pune</span>
-            </h1>
+            <p className="location-hero-title">
+              Powder Packing Machine
+            </p>
           </div>
         </div>
       </section>
@@ -57,21 +80,37 @@ export default function PunePowderPackingClient() {
       {/* Main Content Container */}
       <main className="siddhi-layout-main">
         <div className="siddhi-card">
-          
+          <h1
+            className="siddhi-h2"
+            style={{
+              fontSize: 'clamp(1.5rem, 2.5vw, 2.1rem)',
+              textAlign: 'center',
+              marginBottom: '1.5rem',
+              paddingBottom: '0.75rem',
+              borderBottom: '2px solid #f1f5f9',
+              color: '#0f172a'
+            }}
+          >
+            Powder Packing Machine Manufacturer in <span style={{ color: '#d31224' }}>Pune</span>
+          </h1>
+
           {/* Top 2-Column Product Showcase Row */}
           <div className="siddhi-top-grid">
             <div>
               <div className="siddhi-img-box">
-                <img 
+                <img
                   key={selectedImage.id}
-                  src={selectedImage.src} 
+                  src={selectedImage.src}
                   alt={selectedImage.alt}
                   title={selectedImage.alt}
                 />
               </div>
 
               {/* Thumbnails */}
-              <div className="siddhi-thumbs-row">
+              <div
+                className="siddhi-thumbs-row"
+                style={{ gridTemplateColumns: `repeat(${machineImages.length}, minmax(0, 1fr))` }}
+              >
                 {machineImages.map((img) => {
                   const isActive = selectedImage.id === img.id;
                   return (
@@ -82,10 +121,10 @@ export default function PunePowderPackingClient() {
                       className={`siddhi-thumb-btn ${isActive ? 'active' : ''}`}
                       title={img.name}
                     >
-                      <img 
-                        src={img.src} 
-                        alt={img.name} title={img.name} 
-                        style={{ width: '100%', height: '36px', objectFit: 'contain' }} 
+                      <img
+                        src={img.src}
+                        alt={img.name} title={img.name}
+                        style={{ width: '100%', height: '36px', objectFit: 'contain' }}
                       />
                       <span style={{ fontSize: '0.65rem', fontWeight: 600, color: isActive ? '#d31224' : '#64748b', whiteSpace: 'nowrap' }}>
                         {img.name}
@@ -94,20 +133,74 @@ export default function PunePowderPackingClient() {
                   );
                 })}
               </div>
+
+              {/* Action Buttons */}
+              <div style={{ display: 'flex', gap: '0.75rem', marginTop: '0.9rem' }}>
+                <a
+                  href="https://wa.me/917517950451?text=Hello%20Bhawani%20Machines%2C%20I%20would%20like%20to%20enquire%20about%20Powder%20Packing%20Machine%20in%20Pune."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    flex: 1,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '0.45rem',
+                    background: '#25d366',
+                    color: '#ffffff',
+                    padding: '0.68rem 0.9rem',
+                    borderRadius: '8px',
+                    fontWeight: 700,
+                    fontSize: '0.88rem',
+                    textDecoration: 'none',
+                    boxShadow: '0 4px 12px rgba(37, 211, 102, 0.25)'
+                  }}
+                >
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.453 3.484 1.328 5.016L2 22l5.156-1.359c1.484.813 3.156 1.25 4.875 1.25 5.516 0 9.969-4.453 9.969-9.969C22 6.453 17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2.016 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .422.016.609.016.203 0 .453-.078.703.531.266.641.891 2.188.969 2.344.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.328.328-.141.656.188.328.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.625 1.609.328.156.516.125.703-.094.188-.219.813-.953 1.031-1.281.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z" />
+                  </svg>
+                  WhatsApp Now
+                </a>
+                <Link
+                  href="/contact"
+                  style={{
+                    flex: 1,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '0.45rem',
+                    background: 'var(--primary-color, #d31224)',
+                    color: '#ffffff',
+                    padding: '0.68rem 0.9rem',
+                    borderRadius: '8px',
+                    fontWeight: 700,
+                    fontSize: '0.88rem',
+                    textDecoration: 'none',
+                    boxShadow: '0 4px 12px rgba(211, 18, 36, 0.25)'
+                  }}
+                >
+                  Send Enquiry
+                </Link>
+              </div>
             </div>
 
             <div>
-              <h2 className="siddhi-h2">
-                Powder Packing Machine in Pune
-              </h2>
               <p className="siddhi-p">
-                Anyone who has packed powder by hand knows how it goes. The scoop never gives the same weight twice, fine dust settles on the table and the floor, and a few pouches always come out with a crooked seal. When orders start growing, packing becomes the slowest part of the business.
+                Bhawani Machines is a trusted powder packing machine manufacturer and supplier in Pune. We build auger-based powder packaging and filling machines at our own workshop on Katraj-Narhe Road. We are also a supplier, exporter, dealer, distributor, so you deal with one team from enquiry to delivery. Our machines handle spice and masala powder, flour, milk powder, cocoa, herbs, chemical, paint and cosmetic powders. Some form the pouch, fill it and seal it, and others focus on accurate filling.
               </p>
               <p className="siddhi-p" style={{ marginBottom: 0 }}>
-                Bhawani Machines builds packaging machines right here in Pune, and the APF Series is our answer to this problem. It is an automatic powder packing machine that forms the pouch, fills it and seals it in one cycle. Three models cover pack sizes from 3 g up to 1000 g, so a masala maker, a flour mill or a small food brand in Pune can find a size that fits.
+                Packing powder by hand wastes material and fills the room with dust. A machine gives you the same weight in every pack, a cleaner floor and a steady pace through the shift. Our Pune customers choose us because the team that builds the machine also guides the setup and the service. Tell us what you pack and the pack size, and we will suggest a model. Call us today for a quote.
               </p>
             </div>
           </div>
+
+          {/* Powder Packaging Machine Dealer, Distributor in Pune */}
+          <h2 className="siddhi-h3">
+            Powder Packaging Machine Dealer, Distributor in Pune
+          </h2>
+          <p className="siddhi-p">
+            If you are looking for a powder Filling machine dealer or distributor in Pune, you can speak to us directly and skip the middleman. Masala and spice grinders, flour mills, small chemical Powder Packaging Machine around Pimpri-Chinchwad and Talegaon, and cosmetic startups are all welcome to talk to us. We can also add sealing, coding and carton packing equipment, so your whole line comes from one source. Share your powder, pack size and daily target, and we will plan a sensible set-up together.
+          </p>
 
           {/* What Is a Powder Packing Machine? */}
           <h3 className="siddhi-h3">
@@ -119,6 +212,131 @@ export default function PunePowderPackingClient() {
           <p className="siddhi-p">
             The APF Series uses an auger screw to push the powder out. Each turn of the screw releases a fixed amount, so the first pouch of the day and the thousandth one come out the same.
           </p>
+
+          {/* Types of Powder Filling Machines */}
+          <h3 className="siddhi-h3">
+            Types of Powder Filling Machines
+          </h3>
+          <p className="siddhi-p">
+            We offer five models in two groups. The TPF and VPF machines are powder filling machines that do so with an auger, while the APF series is a full form-fill-seal packing machine. Here they are, from the smallest to the largest.
+          </p>
+
+          <h4 className="siddhi-h4">
+            Tabletop Auger Powder Filling Machine (TPF-300)
+          </h4>
+          <p className="siddhi-p">
+            The TPF-300 is a tabletop auger filler with a stepper motor, a 10 L hopper and a 500 W drive. It doses 0.5 to 1000 g at 15 to 25 bags a minute and weighs 60 kg. It suits a spice startup, a herbal blend maker or a small chemical supplier with limited floor space.
+          </p>
+
+          <h4 className="siddhi-h4">
+            Floor Standing Auger Powder Filling Machine (VPF-1000)
+          </h4>
+          <p className="siddhi-p">
+            The VPF-1000 uses a servo motor, a 25 L hopper and a 1.25 kW drive. It fills 10 to 2000 g at 15 to 30 bags a minute, and the screw size can be customized. It weighs 170 kg. Choose it for bulk masala, baking flour, cosmetic or pharmaceutical powders in larger packs.
+          </p>
+
+          <h4 className="siddhi-h4">
+            Automatic Turmeric Powder Pouch Packaging Machine (APF-100)
+          </h4>
+          <p className="siddhi-p">
+            The APF-100 forms, fills and seals the pouch with a straight screw. It handles 3 to 100 g at 20 to 35 pouches a minute on film up to 260 mm wide. Power is 1 kW, with 0.4 to 0.6 MPa air. It fits sachets of turmeric, cocoa or milk powder.
+          </p>
+
+          <h4 className="siddhi-h4">
+            Automatic Chilli Powder Pouch Packing Machine (APF-250)
+          </h4>
+          <p className="siddhi-p">
+            The APF-250 fills 5 to 250 g at 20 to 30 pouches a minute. It takes film up to 340 mm wide with a sealing length of 280 mm, and weighs 105 kg. Choose it for 100 g and 200 g retail packs of chilli powder, coriander powder or flour.
+          </p>
+
+          <h4 className="siddhi-h4">
+            Automatic Flour Packaging Machine (APF-1000)
+          </h4>
+          <p className="siddhi-p">
+            The APF-1000 fills 100 to 1000 g at 15 to 25 pouches a minute. It runs on 1.5 kW and 0.5 to 0.7 MPa air, with film up to 480 mm wide and a sealing length of 390 mm. It suits kilo packs of atta or chemical powder.
+          </p>
+
+          <p className="siddhi-p">
+            <strong>How to choose:</strong> Start with your pack weight. For 100 g or less, compare the TPF-300 and APF-100. For 100 to 250 g, the APF-250 fits well. For kilo packs, look at the APF-1000 or VPF-1000. Then decide whether you need pouch forming and sealing, or only accurate filling.
+          </p>
+          <p className="siddhi-p">
+            <strong>Other types in the market:</strong> Some units use volumetric cup fillers for free-flowing powders, which are simple but less precise for fine, fluffy powders. Others use multi-lane stick-pack machines for single-serve sachets, or nitrogen-flush systems for products that spoil when exposed to air. They suit specific needs and cost more. For most Pune packers, an auger machine is the practical starting point.
+          </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+
+          <h4 className="siddhi-h4">
+            Installation steps
+          </h4>
+          <ul className="siddhi-list">
+            <li>
+              Place the machine on a level, dry floor near a 220 V, 50 Hz power point. For the APF series, arrange compressed air at the pressure listed for your model.
+            </li>
+            <li>
+              Load the film roll and fit the bag former that matches your pouch width. Maximum film width is 260 mm on the APF-100, 340 mm on the APF-250 and 480 mm on the APF-1000.
+            </li>
+            <li>
+              Fit the auger screw that suits your powder, then set the fill weight, bag length and speed. Filler models like the TPF-300 and VPF-1000 are set from the touch screen.
+            </li>
+            <li>
+              Run trial packs with your own powder, weigh several of them and adjust until they match the label. Start full production only after this check.
+            </li>
+          </ul>
+
+          <h4 className="siddhi-h4">
+            Maintenance tips
+          </h4>
+          <ul className="siddhi-list">
+            <li>
+              Clean the hopper and auger after every shift and every product change, so flavors and colors never mix between batches.
+            </li>
+            <li>
+              In Pune&apos;s monsoon months, store powder in a dry place and drain moisture from the air line. Damp powder clumps and blocks the screw.
+            </li>
+            <li>
+              Check the sealing jaws, cutter and moving parts at regular intervals, and call our team when you notice weak seals or uneven weights.
+            </li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Fine powders such as flour and some chemicals can burn if dust builds up. Keep the area clean and well ventilated. Switch off the power and release air pressure before cleaning or changing the screw.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Ready to stop packing by the scoop? Tell us your powder, pack size and daily quantity, and we will suggest a model and send you a quote. We deliver from our Pune workshop, and export enquiries are welcome too.
+          </p>
+          <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '10px', padding: '1.15rem 1.35rem', marginBottom: '1.5rem' }}>
+            <ul className="siddhi-list" style={{ marginBottom: '0.85rem' }}>
+              <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+              <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+              <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+              <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune – 411046</li>
+            </ul>
+            <Link
+              href="/contact"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                background: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.6rem 1.25rem',
+                borderRadius: '8px',
+                fontWeight: 700,
+                fontSize: '0.9rem',
+                textDecoration: 'none'
+              }}
+            >
+              Contact Us
+            </Link>
+          </div>
 
           {/* Why Choose Powder Packing Machines From Bhawani Machines? */}
           <h3 className="siddhi-h3">
@@ -310,55 +528,76 @@ export default function PunePowderPackingClient() {
           </p>
 
           {/* Frequently Asked Questions */}
-          <h3 className="siddhi-h3">
-            Frequently Asked Questions
+          <h3 className="siddhi-h3" style={{ display: 'flex', alignItems: 'center', gap: '0.55rem' }}>
+            <span style={{ display: 'inline-block', width: '4px', height: '1.25rem', background: '#d31224', borderRadius: '2px' }} />
+            Frequently Asked Questions – FAQ
           </h3>
 
-          <div style={{ marginTop: '1rem' }}>
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q1. Do you make powder packing machines in Pune?
-              </h4>
-              <p className="siddhi-faq-a">
-                Yes. We build the APF Series in Pune and supply to businesses in the city and nearby areas.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q2. Which model should I choose?
-              </h4>
-              <p className="siddhi-faq-a">
-                It depends on your pack size. APF-100 fills 3 to 100 g, APF-250 fills 5 to 250 g and APF-1000 fills 100 to 1000 g. Tell us your usual pack and we will suggest the right one.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q3. What powders can it pack?
-              </h4>
-              <p className="siddhi-faq-a">
-                Spices, flour, milk powder, cocoa powder, chemical powder and paint powder are all suitable.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q4. Can I change the pack weight and pouch size?
-              </h4>
-              <p className="siddhi-faq-a">
-                Yes. Pack weight, bag length and speed can be adjusted, and you can fit a different bag former to run another pouch width.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q5. Do you help with installation and training?
-              </h4>
-              <p className="siddhi-faq-a">
-                Yes. Our team gives installation guidance and operator training, and stays in touch for service after delivery.
-              </p>
-            </div>
+          <div style={{ marginTop: '1rem', display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+            {faqs.map((faq, idx) => {
+              const isOpen = openFaqIndex === idx;
+              return (
+                <div
+                  key={faq.q}
+                  className="siddhi-faq-item"
+                  style={{
+                    marginBottom: 0,
+                    padding: 0,
+                    borderColor: isOpen ? '#d31224' : '#e2e8f0',
+                    background: isOpen ? '#ffffff' : '#f8fafc',
+                    transition: 'border-color 0.2s ease, background 0.2s ease'
+                  }}
+                >
+                  <button
+                    type="button"
+                    aria-expanded={isOpen}
+                    onClick={() => setOpenFaqIndex(isOpen ? -1 : idx)}
+                    style={{
+                      width: '100%',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'space-between',
+                      gap: '1rem',
+                      padding: '1rem 1.25rem',
+                      background: 'transparent',
+                      border: 'none',
+                      textAlign: 'left',
+                      cursor: 'pointer',
+                      fontSize: '0.97rem',
+                      fontWeight: 700,
+                      color: '#0f172a'
+                    }}
+                  >
+                    <span>{idx + 1}. {faq.q}</span>
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="18"
+                      height="18"
+                      fill="none"
+                      stroke="#d31224"
+                      strokeWidth="2.5"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      style={{
+                        flexShrink: 0,
+                        transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                        transition: 'transform 0.2s ease'
+                      }}
+                      aria-hidden="true"
+                    >
+                      <polyline points="6 9 12 15 18 9" />
+                    </svg>
+                  </button>
+                  {isOpen && (
+                    <div style={{ padding: '0 1.25rem 1rem 1.25rem' }}>
+                      <p className="siddhi-faq-a" style={{ margin: 0 }}>
+                        {faq.a}
+                      </p>
+                    </div>
+                  )}
+                </div>
+              );
+            })}
           </div>
 
         </div>

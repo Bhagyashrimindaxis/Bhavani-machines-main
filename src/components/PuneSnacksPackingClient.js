@@ -30,8 +30,32 @@ const machineImages = [
   }
 ];
 
+const faqs = [
+  {
+    q: '1. Do you supply snacks packing machines in Pune?',
+    a: 'Yes. We make them in Pune and supply them to snack makers in the city and nearby areas, with installation help and after-sales service from our own team.',
+  },
+  {
+    q: '2. What snacks can I pack?',
+    a: 'Pouch packing machines handle snacks, nuts, seeds, pulses and dry fruits, while flow wrap machines suit biscuits, bakery items and chocolates. Tell us your product and we will confirm the best fit.',
+  },
+  {
+    q: '3. Which pouch sealing styles do you have?',
+    a: 'Center sealing, side sealing and four-side sealing are available on pouch packing models. The right one depends on how you want your finished pack to look.',
+  },
+  {
+    q: '4. How fast does the machine run?',
+    a: 'It depends on the model and the product. Multi-head pouch packing machines are listed at 20 to 60 pouches per minute, and flow wrap models can run faster for suitable products.',
+  },
+  {
+    q: '5. Can I see a machine before I buy it?',
+    a: 'Yes. Please call us before you visit, so we can arrange a demo that suits your product.',
+  },
+];
+
 export default function PuneSnacksPackingClient() {
   const [selectedImage, setSelectedImage] = useState(machineImages[0]);
+  const [openFaqIndex, setOpenFaqIndex] = useState(0);
 
   return (
     <div className="product-page pune-snacks-packing-page">
@@ -46,10 +70,9 @@ export default function PuneSnacksPackingClient() {
           </nav>
 
           <div className="location-hero-inner">
-            {/* Centered H1 */}
-            <h1 className="location-hero-title">
-              Snacks Packing Machine Manufacturer in <span className="location-highlight">Pune</span>
-            </h1>
+            <p className="location-hero-title">
+              Snacks Packing Machine
+            </p>
           </div>
         </div>
       </section>
@@ -57,7 +80,20 @@ export default function PuneSnacksPackingClient() {
       {/* Main Content Container */}
       <main className="siddhi-layout-main">
         <div className="siddhi-card">
-          
+          <h1
+            className="siddhi-h2"
+            style={{
+              textAlign: 'center',
+              background: '#f8fafc',
+              borderBottom: '3px solid var(--primary-color, #d31224)',
+              borderRadius: '8px',
+              padding: '0.9rem 1.25rem',
+              marginBottom: '1.75rem',
+            }}
+          >
+            Snacks Packing Machine Manufacturer in Pune
+          </h1>
+
           {/* Top 2-Column Product Showcase Row */}
           <div className="siddhi-top-grid">
             <div>
@@ -71,7 +107,7 @@ export default function PuneSnacksPackingClient() {
               </div>
 
               {/* Thumbnails */}
-              <div className="siddhi-thumbs-row">
+              <div className="siddhi-thumbs-row" style={{ gridTemplateColumns: `repeat(${machineImages.length}, minmax(0, 1fr))` }}>
                 {machineImages.map((img) => {
                   const isActive = selectedImage.id === img.id;
                   return (
@@ -94,20 +130,74 @@ export default function PuneSnacksPackingClient() {
                   );
                 })}
               </div>
+
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: '1fr 1fr',
+                  gap: '10px',
+                  marginTop: '12px',
+                }}
+              >
+                <a
+                  href="https://wa.me/917517950451?text=Hello%20Bhawani%20Machines%2C%20I%20would%20like%20to%20enquire%20about%20Snacks%20Packing%20Machine%20in%20Pune."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    backgroundColor: '#25d366',
+                    color: '#ffffff',
+                    padding: '0.68rem 0.75rem',
+                    borderRadius: '6px',
+                    fontWeight: 700,
+                    fontSize: '0.9rem',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '7px',
+                    textDecoration: 'none',
+                  }}
+                >
+                  <i className="fab fa-whatsapp"></i>
+                  WhatsApp Now
+                </a>
+                <Link
+                  href="/contact"
+                  style={{
+                    backgroundColor: 'var(--primary-color, #d31224)',
+                    color: '#ffffff',
+                    padding: '0.68rem 0.75rem',
+                    borderRadius: '6px',
+                    fontWeight: 700,
+                    fontSize: '0.9rem',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '7px',
+                    textDecoration: 'none',
+                  }}
+                >
+                  <i className="fas fa-envelope"></i>
+                  Send Enquiry
+                </Link>
+              </div>
             </div>
 
             <div>
-              <h2 className="siddhi-h2">
-                Snacks Packing Machine in Pune
-              </h2>
               <p className="siddhi-p">
-                Pune loves its snacks. From the chakli and bhakarwadi in a neighbourhood sweet shop to chips, namkeen and roasted nuts in a supermarket, there is always a pouch somewhere that has to stay crisp, look neat and reach the customer in good shape. When packing is done by hand, that is hard to keep up as orders grow.
+                Bhawani Machines is a trusted snacks packing machine manufacturer and supplier in Pune. We build Namkeen pouch packing machines and flow wrap machines at our factory on Katraj-Narhe Road. We work as a manufacturer, supplier, exporter, so one team can handle your chips packing machine, namkeen packing machine or bakery wrapping line. Our machines serve namkeen makers, chips and wafer units, dry fruit packers and bakeries.
               </p>
               <p className="siddhi-p" style={{ marginBottom: 0 }}>
-                Bhawani Machines is a Pune-based manufacturer, supplier and trader of snacks packing machines. This page explains what these machines do, where they are used and what to think about before buying one for your unit.
+                Hand packing is slow and uneven. A machine gives every pouch the same weight and the same seal, and it keeps your line moving when festival orders pile up. Because we build and service the machines ourselves, advice and spares are one call away. Tell us your product, pouch size and daily target, and we will suggest the right model.
               </p>
             </div>
           </div>
+
+          <h2 className="siddhi-h3">
+            Snacks Packaging Machine Dealer, Distributor in Pune
+          </h2>
+          <p className="siddhi-p">
+            Many buyers in Pune do not want to chase three or four vendors. As a dealer and distributor, we supply snacks packing machines along with the equipment a line needs, such as sealers, conveyors and coding machines. Units in Hadapsar, Bhosari, Chakan, Ranjangaon and the wider Pune district can be bought from one source, with delivery from our Pune factory. Distributors and new start-ups who want to add packing machines to their catalogue are welcome to discuss terms with us.
+          </p>
 
           {/* What Is a Snacks Packing Machine? */}
           <h3 className="siddhi-h3">
@@ -116,6 +206,134 @@ export default function PuneSnacksPackingClient() {
           <p className="siddhi-p">
             It is a machine that takes a measured amount of snacks, puts it into a pouch or wrapper and seals it, so you don’t have to weigh, fill and seal each pack by hand. Pouch packing machines make the bag from a roll of film, fill it, seal it and cut it in one cycle. Flow wrap machines are better for solid items like biscuits and bakery snacks, wrapping each piece or stack on its own.
           </p>
+
+          {/* Types of Snacks Packaging Machine We Offer */}
+          <h3 className="siddhi-h3">
+            Types of Snacks Packaging Machine We Offer
+          </h3>
+          <p className="siddhi-p">
+            Our range starts with small pouch packers for 100 g packs. It goes up to a bulk machine for 5 kg bags, plus a fast flow wrap machine for biscuits and bakery items. Choose by pack weight first, then by speed.
+          </p>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Automatic Pouch Packing Machine (100 Series)</h4>
+            <p className="siddhi-p">
+              The AGS-100 fills 1 to 100 g at about 10 to 25 bags a minute, depending on the version, and the AGD-100 fills two pouches at once. You can choose electric or pneumatic drive. It suits small trial packs of nuts, seeds and dry fruits for a new snack brand.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Automatic Wafers Pouch Filling Machine (500 Series)</h4>
+            <p className="siddhi-p">
+              The AGS-500 fills 5 to 500 g and takes film up to 340 mm wide. Single-head versions run at 5 to 18 bags a minute. Choose it for 200 g and 500 g retail packs of roasted nuts, seeds and dry snack mixes sold through shops.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Automatic Snacks Pouch Packing Machine (1000 Series)</h4>
+            <p className="siddhi-p">
+              Built for family packs, the AGS-1000 fills 100 to 1000 g with centre-sealed pouches on film up to 420 mm wide. Output is 6 to 18 bags a minute. A snack maker moving from 250 g to 1 kg pouches will find it a natural next step.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Automatic Namkeen Pouch Packing Machine (5000 Series)</h4>
+            <p className="siddhi-p">
+              The AGS-5000P is the largest in our range. It fills 100 to 5000 g, runs on pneumatic power and works with a conveyor at 5 to 12 bags a minute. Choose it for bulk bags of dry snack mixes sold to wholesalers and caterers.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Four Head Chips Pouch Packing Machine (AGF Series)</h4>
+            <p className="siddhi-p">
+              Four filling heads make this our fastest pouch machine. The AGF-100 fills 1 to 100 g per head at 25 to 40 bags a minute, and the AGF-1000 fills 100 to 1000 g per head at 25 to 35 bags a minute. Both are pneumatic. Choose it when daily volumes outgrow a single-head machine.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Flow Wrap Machine (BG350DAN)</h4>
+            <p className="siddhi-p">
+              This servo machine wraps individual solid pieces at 40 to 230 packs a minute. It has three-servo cutting, touchscreen control, memory for 99 product sizes and cutting accuracy within 2 mm. It handles products up to 60 mm high. Choose it for biscuits, cookies, bars and wrapped chocolates.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Flow Wrap Machine (BG350XDAN)</h4>
+            <p className="siddhi-p">
+              The BG350XDAN is the second model in the BG350 series. It uses an auto sensor and is rated at 25 m a minute, with a minimum bag length of 90 mm on the double knife. Its frame is lower than the BG350DAN, at 1100 mm. Choose it when workshop height is tight.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Floor Standing Particle Filler for Chips (GF-C1000 Series)</h4>
+            <p className="siddhi-p">
+              This is a semi-automatic option for light, bulky products. The GF-C1000 has a 35 x 55 x 39 cm hopper, a 300 W drive and a 50 to 5000 g range at 5 to 15 bags a minute. The site lists it for chips. Choose it for a small chip unit that is not ready for a full automatic line.
+            </p>
+          </div>
+
+          <p className="siddhi-p">
+            <strong>How to choose:</strong> Match the machine to the snack. Loose nuts and dry mixes suit the pouch series. Packs of chips or puffed snacks may suit the GF-C1000, since they need a large hopper. Solid pieces like biscuits suit flow wrap. For fragile or oily snacks, send us a sample, and we will confirm the right filling method.
+          </p>
+          <p className="siddhi-p">
+            <strong>Other types in the market:</strong> This is a general comparison, not a company offer. Large snack factories often use vertical form-fill-seal machines with multihead weighers, sometimes with nitrogen flushing to keep chips fresh. They suit very high volumes and cost far more. Some brands also use rotary machines for ready-made stand-up pouches. The machines above are a practical fit for small and mid-size units.
+          </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+          <h4 className="siddhi-h4">Installation steps</h4>
+          <ul className="siddhi-list">
+            <li>Place the machine on a flat, level floor close to a 220 V, 50 Hz supply with proper earthing. Leave space to load film and move finished pouches.</li>
+            <li>For pneumatic models, connect clean, dry compressed air at the pressure in the machine&#39;s specification.</li>
+            <li>Fit the film roll and the bag former that matches your pouch width. Then set pack length, speed and seal temperature on the controller.</li>
+            <li>Run a few empty pouches, then test with your snack. Weigh sample packs on a scale and adjust until they match the label.</li>
+          </ul>
+
+          <h4 className="siddhi-h4">Maintenance tips</h4>
+          <ul className="siddhi-list">
+            <li>Clean product-contact parts after every shift. Oil and crumbs from fried snacks build up fast and affect seal quality.</li>
+            <li>Check the sealing jaws and moving parts regularly, and lubricate them as per the manual. During Pune&#39;s humid monsoon months, keep film rolls dry so seals stay clean.</li>
+            <li>Keep a small set of common spares at the plant so a minor fault does not stop production.</li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Switch off the power and air supply before cleaning or clearing a jam. Keep hands away from the sealing jaws, and allow only trained operators to run the machine.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Looking for a snacks packing machine supplier in Pune? Send us your product, pouch size and expected output. We will reply with a suitable model and a quote.
+          </p>
+          <ul className="siddhi-list">
+            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
+          </ul>
+          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
+            <Link
+              href="/contact"
+              style={{
+                backgroundColor: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.65rem 1.4rem',
+                borderRadius: '6px',
+                fontWeight: 700,
+                fontSize: '0.95rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                textDecoration: 'none',
+              }}
+            >
+              Contact Us
+              <i className="fas fa-arrow-right"></i>
+            </Link>
+          </div>
 
           {/* Why Choose Snacks Packing Machine From Bhawani Machines? */}
           <h3 className="siddhi-h3">
@@ -307,55 +525,75 @@ export default function PuneSnacksPackingClient() {
           </p>
 
           {/* Frequently Asked Questions */}
-          <h3 className="siddhi-h3">
-            Frequently Asked Questions
+          <h3
+            className="siddhi-h3"
+            style={{
+              backgroundColor: '#f8fafc',
+              borderLeft: '4px solid var(--primary-color, #d31224)',
+              padding: '0.65rem 1rem',
+              borderRadius: '4px',
+              marginBottom: '1rem',
+            }}
+          >
+            Frequently Asked Questions &#8211; FAQ
           </h3>
 
-          <div style={{ marginTop: '1rem' }}>
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q1. Do you supply snacks packing machines in Pune?
-              </h4>
-              <p className="siddhi-faq-a">
-                Yes. We make them in Pune and supply them to snack makers in the city and nearby areas, with installation help and after-sales service from our own team.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q2. What snacks can I pack?
-              </h4>
-              <p className="siddhi-faq-a">
-                Pouch packing machines handle snacks, nuts, seeds, pulses and dry fruits, while flow wrap machines suit biscuits, bakery items and chocolates. Tell us your product and we will confirm the best fit.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q3. Which pouch sealing styles do you have?
-              </h4>
-              <p className="siddhi-faq-a">
-                Center sealing, side sealing and four-side sealing are available on pouch packing models. The right one depends on how you want your finished pack to look.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q4. How fast does the machine run?
-              </h4>
-              <p className="siddhi-faq-a">
-                It depends on the model and the product. Multi-head pouch packing machines are listed at 20 to 60 pouches per minute, and flow wrap models can run faster for suitable products.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q5. Can I see a machine before I buy it?
-              </h4>
-              <p className="siddhi-faq-a">
-                Yes. Please call us before you visit, so we can arrange a demo that suits your product.
-              </p>
-            </div>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginTop: '1rem' }}>
+            {faqs.map((faq, idx) => {
+              const isOpen = openFaqIndex === idx;
+              return (
+                <div
+                  key={faq.q}
+                  style={{
+                    border: `1px solid ${isOpen ? 'var(--primary-color, #d31224)' : '#e2e8f0'}`,
+                    borderRadius: '8px',
+                    backgroundColor: '#ffffff',
+                    overflow: 'hidden',
+                    transition: 'border-color 0.2s ease',
+                  }}
+                >
+                  <button
+                    type="button"
+                    onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
+                    aria-expanded={isOpen}
+                    style={{
+                      width: '100%',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'space-between',
+                      gap: '1rem',
+                      padding: '1rem 1.25rem',
+                      background: 'transparent',
+                      border: 'none',
+                      textAlign: 'left',
+                      cursor: 'pointer',
+                      fontSize: '1.02rem',
+                      fontWeight: 700,
+                      color: '#071b2f',
+                    }}
+                  >
+                    <span>{faq.q}</span>
+                    <i
+                      className="fas fa-chevron-down"
+                      style={{
+                        color: 'var(--primary-color, #d31224)',
+                        fontSize: '0.9rem',
+                        transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                        transition: 'transform 0.2s ease',
+                        flexShrink: 0,
+                      }}
+                    ></i>
+                  </button>
+                  {isOpen && (
+                    <div style={{ padding: '0 1.25rem 1.1rem' }}>
+                      <p className="siddhi-faq-a" style={{ margin: 0 }}>
+                        {faq.a}
+                      </p>
+                    </div>
+                  )}
+                </div>
+              );
+            })}
           </div>
 
         </div>

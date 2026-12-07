@@ -36,8 +36,32 @@ const machineImages = [
   }
 ];
 
+const faqs = [
+  {
+    q: '1. Do you make automatic counting and packing machines in Pune?',
+    a: 'Yes. We build them in Pune and supply them to businesses in the city and nearby areas, with installation guidance and after-sales support.',
+  },
+  {
+    q: '2. What can I pack on these machines?',
+    a: 'Flour, rice, grains, coffee beans, seeds, nuts, dry fruits and small components suit these machines. Non-sticky solid particles and powders work best.',
+  },
+  {
+    q: '3. Single head or four head, which one should I pick?',
+    a: 'A single head machine fills one pouch at a time and suits smaller volumes. A four head machine has four independent filling heads and gives much higher output.',
+  },
+  {
+    q: '4. How fast does it run?',
+    a: 'It depends on the model. The 100 series single and double head machines run at roughly 10 to 25 bags per minute, and the four head models reach up to 40 bags per minute.',
+  },
+  {
+    q: '5. Can I see the machine working before I order?',
+    a: 'Yes. Please call us before you visit, so we can set up a demo with your product.',
+  },
+];
+
 export default function PuneCountingPackingClient() {
   const [selectedImage, setSelectedImage] = useState(machineImages[0]);
+  const [openFaqIndex, setOpenFaqIndex] = useState(0);
 
   return (
     <div className="product-page pune-counting-packing-page">
@@ -52,10 +76,9 @@ export default function PuneCountingPackingClient() {
           </nav>
 
           <div className="location-hero-inner">
-            {/* Centered H1 */}
-            <h1 className="location-hero-title">
-              Automatic Counting and Packing Machine Manufacturer in <span className="location-highlight">Pune</span>
-            </h1>
+            <p className="location-hero-title">
+              Automatic Counting and Packing Machine
+            </p>
           </div>
         </div>
       </section>
@@ -63,7 +86,20 @@ export default function PuneCountingPackingClient() {
       {/* Main Content Container */}
       <main className="siddhi-layout-main">
         <div className="siddhi-card">
-          
+          <h1
+            className="siddhi-h2"
+            style={{
+              textAlign: 'center',
+              background: '#f8fafc',
+              borderBottom: '3px solid var(--primary-color, #d31224)',
+              borderRadius: '8px',
+              padding: '0.9rem 1.25rem',
+              marginBottom: '1.75rem',
+            }}
+          >
+            Automatic Counting and Packing Machine Manufacturer in Pune
+          </h1>
+
           {/* Top 2-Column Product Showcase Row */}
           <div className="siddhi-top-grid">
             <div>
@@ -77,7 +113,7 @@ export default function PuneCountingPackingClient() {
               </div>
 
               {/* Thumbnails */}
-              <div className="siddhi-thumbs-row">
+              <div className="siddhi-thumbs-row" style={{ gridTemplateColumns: `repeat(${machineImages.length}, minmax(0, 1fr))` }}>
                 {machineImages.map((img) => {
                   const isActive = selectedImage.id === img.id;
                   return (
@@ -100,20 +136,74 @@ export default function PuneCountingPackingClient() {
                   );
                 })}
               </div>
+
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: '1fr 1fr',
+                  gap: '10px',
+                  marginTop: '12px',
+                }}
+              >
+                <a
+                  href="https://wa.me/917517950451?text=Hello%20Bhawani%20Machines%2C%20I%20would%20like%20to%20enquire%20about%20Automatic%20Counting%20and%20Packing%20Machine%20in%20Pune."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    backgroundColor: '#25d366',
+                    color: '#ffffff',
+                    padding: '0.68rem 0.75rem',
+                    borderRadius: '6px',
+                    fontWeight: 700,
+                    fontSize: '0.9rem',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '7px',
+                    textDecoration: 'none',
+                  }}
+                >
+                  <i className="fab fa-whatsapp"></i>
+                  WhatsApp Now
+                </a>
+                <Link
+                  href="/contact"
+                  style={{
+                    backgroundColor: 'var(--primary-color, #d31224)',
+                    color: '#ffffff',
+                    padding: '0.68rem 0.75rem',
+                    borderRadius: '6px',
+                    fontWeight: 700,
+                    fontSize: '0.9rem',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '7px',
+                    textDecoration: 'none',
+                  }}
+                >
+                  <i className="fas fa-envelope"></i>
+                  Send Enquiry
+                </Link>
+              </div>
             </div>
 
             <div>
-              <h2 className="siddhi-h2">
-                Automatic Counting and Packing Machine in Pune
-              </h2>
               <p className="siddhi-p">
-                Counting and packing by hand sounds simple until you do it all day. Someone loses count, someone gets distracted, and soon one pouch has 48 pieces while the next has 52. Customers notice the difference, and your margins feel it too.
+                Bhawani Machines is a trusted automatic counting machines,automatic packing machine manufacturer and supplier in Pune. We build pouch packaging machines at our own workshop on Katraj-Narhe Road. We are also a supplier, exporter, dealer, so one team handles your enquiry from the first call to delivery. Our machines measure each portion, fill the pouch and seal it in one cycle. They suit dry fruits, rice, grains, coffee beans, seeds, flour and small hardware parts.
               </p>
               <p className="siddhi-p" style={{ marginBottom: 0 }}>
-                Bhawani Machines manufacturers, supplies and trades automatic counting and packing machines from our workshop in Pune. This page explains how these machines work, where they fit and what to discuss with us before you order.
+                Why do packers move from hand work to a machine? Every pouch holds the same quantity, one operator can run the whole line, and output stays steady from the first hour to the last. Our Pune customers choose us because the people who build the machine also advise and service it. Share your product and pouch size, and we will suggest the right model. Call us today for a quote.
               </p>
             </div>
           </div>
+
+          <h2 className="siddhi-h3">
+            Automatic Counting and Packaging Machine Dealer, Distributor in Pune
+          </h2>
+          <p className="siddhi-p">
+            If you want to buy from an automatic counting and packing machine dealer or distributor in Pune, you can speak to us directly and skip the middleman. Food packers in the Bhosari and Chakan MIDC belts, dry fruit and grain traders around Market Yard, hardware wholesalers and first-time startups are all welcome to talk to us. We can also add sealing, coding and carton packing equipment, so your whole line comes from one source. Send us your product, daily quantity and budget, and we will work out a sensible set-up together.
+          </p>
 
           {/* What Is an Automatic Counting and Packing Machine? */}
           <h3 className="siddhi-h3">
@@ -122,6 +212,106 @@ export default function PuneCountingPackingClient() {
           <p className="siddhi-p">
             It is a machine that measures the right quantity of your product, drops it into a pouch and seals it, with nobody portioning items by hand. Some products are sold by weight and some by number. In both cases the machine doses, fills and seals in one automatic cycle, so every pack matches what the label says.
           </p>
+
+          {/* Types of Counting and Packing Machines */}
+          <h3 className="siddhi-h3">
+            Types of Counting and Packing Machines
+          </h3>
+          <p className="siddhi-p">
+            We make these machines in single, double and four head formats. Your choice depends on pouch weight and on how many bags you need every hour. Here is the range, starting with the smallest.
+          </p>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Single Head Pouch Packing Machine (AGS-100)</h4>
+            <p className="siddhi-p">
+              The AGS-100 fills one pouch at a time in the 1 to 100 g range. It runs at 10 to 15 bags per minute on the electric straight-frame version and 12 to 18 bags per minute on the pulling-frame versions. You can choose electric drive (1 kW) or pneumatic drive (500 W), with center or side sealing. The straight-frame model needs only about 45 x 52 cm of floor space. That makes it a good fit for a small shop or a startup that wants even portions without a big investment.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Double Head Pouch Packing Machine (AGD-100)</h4>
+            <p className="siddhi-p">
+              The AGD-100 has two filling heads, each handling 1 to 100 g, so it fills two portions in every cycle. Straight-frame versions run at 12 to 18 bags per minute, and the pulling-frame versions reach 25 bags per minute. Electric and pneumatic drives are both available. Choose this double head pouch packing machine when one head cannot keep up with your orders, but a four head machine is more than you need right now. A growing rice, pulses or flour packer is a good example.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Four Head Packing Machine (AGF-100)</h4>
+            <p className="siddhi-p">
+              The AGF-100 is our compact four head packing machine. It has four independent heads, each filling 1 to 100 g, and it runs on pneumatic drive at 25 to 40 bags per minute. It uses center sealing, takes film up to 240 mm wide and makes pouches up to 190 mm long. Power is 1 kW, and air pressure should be 0.4 to 0.6 MPa. It suits high-volume small packs of seeds, nuts, coffee beans or small components, and it needs about 80 x 97 cm of floor space.
+            </p>
+          </div>
+
+          <div style={{ marginBottom: '1rem' }}>
+            <h4 className="siddhi-h4">Large Four Head Packing Machine (AGF-1000)</h4>
+            <p className="siddhi-p">
+              The AGF-1000 fills 100 to 1000 g per head across four heads, at 25 to 35 bags per minute. It takes film up to 420 mm wide and seals pouches up to 390 mm long, so it can handle bigger bags of rice, pulses or grains. The machine weighs 185 kg and occupies about 121 x 117 cm, so plan your floor space and loading route before you order. Wholesalers and larger packing units should look at this model first.
+            </p>
+          </div>
+
+          <p className="siddhi-p">
+            <strong>How to choose:</strong> Start with your pack weight. For packs up to 100 g, compare the AGS-100, AGD-100 and AGF-100. For larger packs of 100 g to 1 kg, look at the AGF-1000. Then match the speed to your daily target and leave some room to grow. Our 500, 1000 and 5000 series machines are listed on separate pages.
+          </p>
+          <p className="siddhi-p">
+            <strong>Other types in the market:</strong> Large food factories often use multihead weighers with vertical form-fill-seal machines for very high-speed snack packing. Pharma and electronics units use tablet or cup counters for tiny items. These systems cost more, need more space and usually need trained technicians. For most small and mid-size units, a compact pouch machine like ours is easier to start with.
+          </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+          <h4 className="siddhi-h4">Installation steps</h4>
+          <ul className="siddhi-list">
+            <li>Choose a level, dry spot near a 220 V, 50 Hz power point, with room to load product and collect packed pouches. For pneumatic models, arrange a clean air supply of 0.4 to 0.6 MPa.</li>
+            <li>Fix the machine in place, load the film roll and fit the bag former that matches your pouch width. Maximum film width is 240 mm on the 100 series and 420 mm on the AGF-1000.</li>
+            <li>Set the pouch length, sealing temperature and fill quantity from the control panel. Our team will show you how.</li>
+            <li>Run trial pouches with your own product, weigh a few and adjust until they match the label. Start full production only after this check.</li>
+          </ul>
+
+          <h4 className="siddhi-h4">Maintenance tips</h4>
+          <ul className="siddhi-list">
+            <li>Clean the hopper, sealing jaws and sensors after every shift, so dust and leftover product do not affect dosing or seal quality.</li>
+            <li>During Pune&#39;s monsoon months, keep flour and powders in a dry place, and drain moisture from the air line on pneumatic models.</li>
+            <li>Check the sealing jaws, cutter and moving parts at regular intervals. Call our service team if you notice weak seals or uneven fills.</li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Switch off the power and release air pressure before cleaning or changing the bag. Keep hands away from the sealing jaws while the machine is running.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Ready to stop counting pouches by hand? Tell us your product, pouch size and daily quantity, and we will recommend a model and send you a quote. We deliver from our Pune workshop, and export enquiries are welcome too.
+          </p>
+          <ul className="siddhi-list">
+            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
+          </ul>
+          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
+            <Link
+              href="/contact"
+              style={{
+                backgroundColor: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.65rem 1.4rem',
+                borderRadius: '6px',
+                fontWeight: 700,
+                fontSize: '0.95rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                textDecoration: 'none',
+              }}
+            >
+              Contact Us
+              <i className="fas fa-arrow-right"></i>
+            </Link>
+          </div>
 
           {/* Why Choose Automatic Counting and Packing Machine From Bhawani Machines? */}
           <h3 className="siddhi-h3">
@@ -317,55 +507,75 @@ export default function PuneCountingPackingClient() {
           </p>
 
           {/* Frequently Asked Questions */}
-          <h3 className="siddhi-h3">
-            Frequently Asked Questions
+          <h3
+            className="siddhi-h3"
+            style={{
+              backgroundColor: '#f8fafc',
+              borderLeft: '4px solid var(--primary-color, #d31224)',
+              padding: '0.65rem 1rem',
+              borderRadius: '4px',
+              marginBottom: '1rem',
+            }}
+          >
+            Frequently Asked Questions &#8211; FAQ
           </h3>
 
-          <div style={{ marginTop: '1rem' }}>
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q1. Do you make automatic counting and packing machines in Pune?
-              </h4>
-              <p className="siddhi-faq-a">
-                Yes. We build them in Pune and supply them to businesses in the city and nearby areas, with installation guidance and after-sales support.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q2. What can I pack on these machines?
-              </h4>
-              <p className="siddhi-faq-a">
-                Flour, rice, grains, coffee beans, seeds, nuts, dry fruits and small components suit these machines. Non-sticky solid particles and powders work best.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q3. Single head or four head, which one should I pick?
-              </h4>
-              <p className="siddhi-faq-a">
-                A single head machine fills one pouch at a time and suits smaller volumes. A four head machine has four independent filling heads and gives much higher output.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q4. How fast does it run?
-              </h4>
-              <p className="siddhi-faq-a">
-                It depends on the model. The 100 series single and double head machines run at roughly 10 to 25 bags per minute, and the four head models reach up to 40 bags per minute.
-              </p>
-            </div>
-
-            <div className="siddhi-faq-item">
-              <h4 className="siddhi-faq-q">
-                Q5. Can I see the machine working before I order?
-              </h4>
-              <p className="siddhi-faq-a">
-                Yes. Please call us before you visit, so we can set up a demo with your product.
-              </p>
-            </div>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginTop: '1rem' }}>
+            {faqs.map((faq, idx) => {
+              const isOpen = openFaqIndex === idx;
+              return (
+                <div
+                  key={faq.q}
+                  style={{
+                    border: `1px solid ${isOpen ? 'var(--primary-color, #d31224)' : '#e2e8f0'}`,
+                    borderRadius: '8px',
+                    backgroundColor: '#ffffff',
+                    overflow: 'hidden',
+                    transition: 'border-color 0.2s ease',
+                  }}
+                >
+                  <button
+                    type="button"
+                    onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
+                    aria-expanded={isOpen}
+                    style={{
+                      width: '100%',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'space-between',
+                      gap: '1rem',
+                      padding: '1rem 1.25rem',
+                      background: 'transparent',
+                      border: 'none',
+                      textAlign: 'left',
+                      cursor: 'pointer',
+                      fontSize: '1.02rem',
+                      fontWeight: 700,
+                      color: '#071b2f',
+                    }}
+                  >
+                    <span>{faq.q}</span>
+                    <i
+                      className="fas fa-chevron-down"
+                      style={{
+                        color: 'var(--primary-color, #d31224)',
+                        fontSize: '0.9rem',
+                        transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                        transition: 'transform 0.2s ease',
+                        flexShrink: 0,
+                      }}
+                    ></i>
+                  </button>
+                  {isOpen && (
+                    <div style={{ padding: '0 1.25rem 1.1rem' }}>
+                      <p className="siddhi-faq-a" style={{ margin: 0 }}>
+                        {faq.a}
+                      </p>
+                    </div>
+                  )}
+                </div>
+              );
+            })}
           </div>
 
         </div>
