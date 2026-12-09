@@ -200,7 +200,7 @@ export default function Home() {
             <div className="about-content">
               <span className="section-pre-title">About Bhawani Machines</span>
               <h3 className="section-title text-left">Powering Industries Across India Since 2021</h3>
-              <p className="lead-text">Bhawani Machines is a trusted name in the industrial machinery sector with over 15 years of excellence. We specialize in providing high-quality food processing equipment, packaging machines, atta plants, and cattle feed plants to businesses across India.</p>
+              <p className="secondary-text">Bhawani Machines is a trusted name in the industrial machinery sector with over 15 years of excellence. We specialize in providing high-quality food processing equipment, packaging machines, atta plants, and cattle feed plants to businesses across India.</p>
               <p className="secondary-text">From small-scale food manufacturers to large industrial plants, we deliver machinery that combines performance, durability, and value — backed by dedicated after-sales support that keeps your operations running smoothly.</p>
               
               <div className="about-bullets">
@@ -513,7 +513,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Contact Section */}
+      {/* Contact Section
       <section id="contact" className="section contact-section">
         <div className="header-container">
           <div className="contact-grid">
@@ -564,7 +564,7 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Social Media Links */}
+              {/* Social Media Links (nested comment omitted)
               <div className="contact-social-section" style={{ marginTop: '2rem', paddingTop: '1.5rem', borderTop: '1px solid #eef2f6' }}>
                 <h4 style={{ fontSize: '1rem', marginBottom: '0.8rem', color: 'var(--secondary-color)', fontWeight: '600' }}>Connect With Us</h4>
                 <div className="contact-social-links" style={{ display: 'flex', gap: '12px' }}>
@@ -589,6 +589,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      */}
     </div>
   );
 }

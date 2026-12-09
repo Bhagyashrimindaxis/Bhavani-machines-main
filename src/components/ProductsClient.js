@@ -89,25 +89,21 @@ export default function ProductsClient() {
   return (
     <div className="products-page">
       {/* Products Page Hero & Breadcrumbs */}
-      <section className="products-hero-section">
-        <div className="header-container" style={{ position: 'relative', zIndex: 2 }}>
-          <nav className="products-breadcrumb" aria-label="Breadcrumb">
-            <Link href="/">Home</Link>
-            <i className="fas fa-chevron-right"></i>
-            <span className="current">Products</span>
+      <section
+        className="about-page-hero"
+        style={{ backgroundImage: "url('/about-hero-01111.webp')" }}
+        role="img"
+        aria-label="Bhawani Machines Industrial Packaging & Processing Machinery Catalogue"
+        title="Bhawani Machines Industrial Packaging & Processing Machinery Catalogue"
+      >
+        <div className="about-hero-inner">
+          <nav className="about-breadcrumb" aria-label="Breadcrumb">
+            <Link href="/">Home</Link> <span>/</span> <span>Products</span>
           </nav>
-          <div className="text-center" style={{ marginTop: '0.5rem' }}>
-            <h1 className="section-title" style={{ color: 'var(--secondary-color)', margin: '0 auto', fontSize: '3.2rem', fontWeight: 900, display: 'inline-block', position: 'relative' }}>
-              All Products
-              <div style={{ position: 'absolute', bottom: '-4px', left: '50%', transform: 'translateX(-50%)', width: '60px', height: '4px', backgroundColor: 'var(--primary-color)', borderRadius: '2px' }}></div>
-            </h1>
-            <h2 style={{ fontSize: '1.15rem', color: '#64748b', fontWeight: 600, margin: '0.75rem auto 0', maxWidth: '720px', lineHeight: 1.6 }}>
-              Industrial Packaging &amp; Processing Machinery Catalogue
-            </h2>
-            <p style={{ color: '#64748b', fontSize: '1.05rem', maxWidth: '680px', margin: '0.5rem auto 0', lineHeight: 1.6 }}>
-              Explore our complete range of packaging, sealing, filling, wrapping, and coding machinery engineered for continuous 24/7 industrial operations.
-            </p>
-          </div>
+          <h1 className="about-hero-heading">All Products</h1>
+          <p className="about-hero-desc">
+            Industrial Packaging &amp; Processing Machinery Catalogue — Explore our complete range of packaging, sealing, filling, wrapping, and coding machinery engineered for continuous 24/7 industrial operations.
+          </p>
         </div>
       </section>
 

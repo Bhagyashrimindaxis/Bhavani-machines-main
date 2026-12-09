@@ -234,63 +234,6 @@ export default function MaharashtraSnacksPackingClient() {
             <strong>Other types in the market:</strong> This is a general comparison, not a company offer. Large snack factories often use vertical form fill seal machines with multihead weighers, sometimes with nitrogen flushing to keep chips fresh. They suit very high volumes and cost far more. Some brands also use rotary machines for ready-made stand-up pouches. The machines above are a practical fit for small and mid-size units.
           </p>
 
-          {/* Installation and Maintenance Guide */}
-          <h3 className="siddhi-h3">
-            Installation and Maintenance Guide
-          </h3>
-          <h4 className="siddhi-h4">Installation steps</h4>
-          <ul className="siddhi-list">
-            <li>Place the machine on a level, firm floor with free space around it for film loading and cleaning.</li>
-            <li>Connect a 220 V, 50 Hz supply. For pneumatic models, connect clean, dry compressed air at the pressure stated for your model.</li>
-            <li>Fit the bag former or film roll to suit your pouch size, then set pack length and weight on the controls.</li>
-            <li>Run test packs and check weight, seal strength and cut position before you start production.</li>
-          </ul>
-
-          <h4 className="siddhi-h4">Maintenance tips</h4>
-          <ul className="siddhi-list">
-            <li>Brush off crumbs, oil and dust from the hopper, sensors and sealing jaws at the end of every shift.</li>
-            <li>Store film in a dry place. Humid monsoon weeks can affect seal quality and make snacks lose crispness.</li>
-            <li>Check belts, jaws and the air supply on a fixed schedule and keep a simple log.</li>
-          </ul>
-
-          <p className="siddhi-p">
-            <strong>Safety note:</strong> Switch off the power and release the air pressure before cleaning, and keep hands away from the sealing jaws and knife while the machine runs.
-          </p>
-
-          {/* Order Now */}
-          <h3 className="siddhi-h3">
-            Order Now
-          </h3>
-          <p className="siddhi-p">
-            Planning a new snack unit or replacing a machine that is slowing you down? Tell us your product, pouch size and daily output, and our team will help you shortlist the right model.
-          </p>
-          <ul className="siddhi-list">
-            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
-            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
-            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
-            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
-          </ul>
-          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
-            <Link
-              href="/contact"
-              style={{
-                backgroundColor: 'var(--primary-color, #d31224)',
-                color: '#ffffff',
-                padding: '0.65rem 1.4rem',
-                borderRadius: '6px',
-                fontWeight: 700,
-                fontSize: '0.95rem',
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                textDecoration: 'none',
-              }}
-            >
-              Contact Us
-              <i className="fas fa-arrow-right"></i>
-            </Link>
-          </div>
-
           {/* Why Choose Snacks Packing Machine From Bhawani Machines? */}
           <h3 className="siddhi-h3">
             Why Choose Snacks Packing Machine From Bhawani Machines?
@@ -491,6 +434,63 @@ export default function MaharashtraSnacksPackingClient() {
           <p className="siddhi-p">
             To ask about a machine, contact Bhawani Machines with your product, pouch size and expected output, and our team will guide you through the options.
           </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+          <h4 className="siddhi-h4">Installation steps</h4>
+          <ul className="siddhi-list">
+            <li>Place the machine on a level, firm floor with free space around it for film loading and cleaning.</li>
+            <li>Connect a 220 V, 50 Hz supply. For pneumatic models, connect clean, dry compressed air at the pressure stated for your model.</li>
+            <li>Fit the bag former or film roll to suit your pouch size, then set pack length and weight on the controls.</li>
+            <li>Run test packs and check weight, seal strength and cut position before you start production.</li>
+          </ul>
+
+          <h4 className="siddhi-h4">Maintenance tips</h4>
+          <ul className="siddhi-list">
+            <li>Brush off crumbs, oil and dust from the hopper, sensors and sealing jaws at the end of every shift.</li>
+            <li>Store film in a dry place. Humid monsoon weeks can affect seal quality and make snacks lose crispness.</li>
+            <li>Check belts, jaws and the air supply on a fixed schedule and keep a simple log.</li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Switch off the power and release the air pressure before cleaning, and keep hands away from the sealing jaws and knife while the machine runs.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Planning a new snack unit or replacing a machine that is slowing you down? Tell us your product, pouch size and daily output, and our team will help you shortlist the right model.
+          </p>
+          <ul className="siddhi-list">
+            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
+          </ul>
+          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
+            <Link
+              href="/contact"
+              style={{
+                backgroundColor: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.65rem 1.4rem',
+                borderRadius: '6px',
+                fontWeight: 700,
+                fontSize: '0.95rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                textDecoration: 'none',
+              }}
+            >
+              Contact Us
+              <i className="fas fa-arrow-right"></i>
+            </Link>
+          </div>
 
           {/* Frequently Asked Questions */}
           <h3

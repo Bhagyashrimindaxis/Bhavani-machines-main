@@ -253,63 +253,6 @@ export default function MaharashtraCountingPackingClient() {
             <strong>Other types in the market:</strong> This is a general comparison, not a company offer. Some factories use optical or vibratory counters for tablets and small parts, and vertical form-fill-seal lines with multihead weighers for very high speeds. The machines above suit small and mid-size packers.
           </p>
 
-          {/* Installation and Maintenance Guide */}
-          <h3 className="siddhi-h3">
-            Installation and Maintenance Guide
-          </h3>
-          <h4 className="siddhi-h4">Installation steps</h4>
-          <ul className="siddhi-list">
-            <li>Place the machine on a level, firm floor with space around it for film loading and cleaning.</li>
-            <li>Connect a 220 V, 50 Hz supply. For pneumatic models, connect clean, dry air at 0.4 to 0.6 MPa.</li>
-            <li>Fit the bag former that matches your pouch width, then set pack length and quantity on the controls.</li>
-            <li>Run test packs and check content, seal strength and cut position before production starts.</li>
-          </ul>
-
-          <h4 className="siddhi-h4">Maintenance tips</h4>
-          <ul className="siddhi-list">
-            <li>Clean the hopper, dosing area and sealing jaws at the end of every shift, especially after flour or powder.</li>
-            <li>Wipe the sensors and check the air supply and belts on a fixed schedule.</li>
-            <li>Keep film in a dry place, since humid monsoon weeks can weaken seals.</li>
-          </ul>
-
-          <p className="siddhi-p">
-            <strong>Safety note:</strong> Switch off the power and release air pressure before cleaning, and keep hands clear of the sealing jaws.
-          </p>
-
-          {/* Order Now */}
-          <h3 className="siddhi-h3">
-            Order Now
-          </h3>
-          <p className="siddhi-p">
-            Starting a new packing line, or tired of counting pouches by hand? Send us your product, pouch size and daily output, and our team will help you shortlist a model.
-          </p>
-          <ul className="siddhi-list">
-            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
-            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
-            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
-            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
-          </ul>
-          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
-            <Link
-              href="/contact"
-              style={{
-                backgroundColor: 'var(--primary-color, #d31224)',
-                color: '#ffffff',
-                padding: '0.65rem 1.4rem',
-                borderRadius: '6px',
-                fontWeight: 700,
-                fontSize: '0.95rem',
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                textDecoration: 'none',
-              }}
-            >
-              Contact Us
-              <i className="fas fa-arrow-right"></i>
-            </Link>
-          </div>
-
           {/* Why Choose Automatic Counting and Packing Machine From Bhawani Machines? */}
           <h3 className="siddhi-h3">
             Why Choose Automatic Counting and Packing Machine From Bhawani Machines?
@@ -510,6 +453,63 @@ export default function MaharashtraCountingPackingClient() {
           <p className="siddhi-p">
             To enquire, contact Bhawani Machines with your product, pouch size and daily volume, and our team will take you through the options.
           </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+          <h4 className="siddhi-h4">Installation steps</h4>
+          <ul className="siddhi-list">
+            <li>Place the machine on a level, firm floor with space around it for film loading and cleaning.</li>
+            <li>Connect a 220 V, 50 Hz supply. For pneumatic models, connect clean, dry air at 0.4 to 0.6 MPa.</li>
+            <li>Fit the bag former that matches your pouch width, then set pack length and quantity on the controls.</li>
+            <li>Run test packs and check content, seal strength and cut position before production starts.</li>
+          </ul>
+
+          <h4 className="siddhi-h4">Maintenance tips</h4>
+          <ul className="siddhi-list">
+            <li>Clean the hopper, dosing area and sealing jaws at the end of every shift, especially after flour or powder.</li>
+            <li>Wipe the sensors and check the air supply and belts on a fixed schedule.</li>
+            <li>Keep film in a dry place, since humid monsoon weeks can weaken seals.</li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Switch off the power and release air pressure before cleaning, and keep hands clear of the sealing jaws.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Starting a new packing line, or tired of counting pouches by hand? Send us your product, pouch size and daily output, and our team will help you shortlist a model.
+          </p>
+          <ul className="siddhi-list">
+            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
+          </ul>
+          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
+            <Link
+              href="/contact"
+              style={{
+                backgroundColor: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.65rem 1.4rem',
+                borderRadius: '6px',
+                fontWeight: 700,
+                fontSize: '0.95rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                textDecoration: 'none',
+              }}
+            >
+              Contact Us
+              <i className="fas fa-arrow-right"></i>
+            </Link>
+          </div>
 
           {/* Frequently Asked Questions */}
           <h3

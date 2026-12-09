@@ -271,63 +271,6 @@ export default function MaharashtraPowderPackingClient() {
             <strong>How to choose:</strong> Start with your pack size in grams, then your daily pouch target. Fine powders that float or clump need care, so send a sample and we will confirm the screw and speed. If you want the pouch formed and sealed on the same machine, choose the APF series. If your pack is filled separately, a TPF or VPF filler may be enough.
           </p>
 
-          {/* Installation and Maintenance Guide */}
-          <h3 className="siddhi-h3">
-            Installation and Maintenance Guide
-          </h3>
-          <h4 className="siddhi-h4">Installation steps</h4>
-          <ul className="siddhi-list">
-            <li>Place the machine on a level, firm floor with free space for film loading, hopper filling and cleaning.</li>
-            <li>Connect a 220 V, 50 Hz supply. For the APF models, connect clean, dry air at the pressure stated for your model.</li>
-            <li>Fit the bag former for your pouch width, then set the pack weight, bag length and speed.</li>
-            <li>Run test packs and weigh them. Check seal strength and cut position before starting production.</li>
-          </ul>
-
-          <h4 className="siddhi-h4">Maintenance tips</h4>
-          <ul className="siddhi-list">
-            <li>Empty the hopper and wipe the screw at the end of every shift. Clean fully when you change from one spice to another.</li>
-            <li>Check the sealing jaws, belts and air supply on a fixed schedule.</li>
-            <li>Store film and powder in a dry place, since humid monsoon weeks cause caking and weak seals.</li>
-          </ul>
-
-          <p className="siddhi-p">
-            <strong>Safety note:</strong> Switch off the power and release air pressure before cleaning, and keep hands away from the screw and sealing jaws.
-          </p>
-
-          {/* Order Now */}
-          <h3 className="siddhi-h3">
-            Order Now
-          </h3>
-          <p className="siddhi-p">
-            Planning a new packing line, or tired of scooping and weighing by hand? Send us your powder, pack size and daily output, and our team will help you shortlist a model.
-          </p>
-          <ul className="siddhi-list">
-            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
-            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
-            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
-            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
-          </ul>
-          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
-            <Link
-              href="/contact"
-              style={{
-                backgroundColor: 'var(--primary-color, #d31224)',
-                color: '#ffffff',
-                padding: '0.65rem 1.4rem',
-                borderRadius: '6px',
-                fontWeight: 700,
-                fontSize: '0.95rem',
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                textDecoration: 'none',
-              }}
-            >
-              Contact Us
-              <i className="fas fa-arrow-right"></i>
-            </Link>
-          </div>
-
           {/* Why Choose Powder Packing Machines From Bhavani Machines? */}
           <h3 className="siddhi-h3">
             Why Choose Powder Packing Machines From Bhavani Machines?
@@ -519,6 +462,63 @@ export default function MaharashtraPowderPackingClient() {
           <p className="siddhi-p">
             Resellers, packaging consultants and people setting up a new plant are all welcome to ask. From our base in Pune, we can put together a full set of machines to suit your space and budget.
           </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+          <h4 className="siddhi-h4">Installation steps</h4>
+          <ul className="siddhi-list">
+            <li>Place the machine on a level, firm floor with free space for film loading, hopper filling and cleaning.</li>
+            <li>Connect a 220 V, 50 Hz supply. For the APF models, connect clean, dry air at the pressure stated for your model.</li>
+            <li>Fit the bag former for your pouch width, then set the pack weight, bag length and speed.</li>
+            <li>Run test packs and weigh them. Check seal strength and cut position before starting production.</li>
+          </ul>
+
+          <h4 className="siddhi-h4">Maintenance tips</h4>
+          <ul className="siddhi-list">
+            <li>Empty the hopper and wipe the screw at the end of every shift. Clean fully when you change from one spice to another.</li>
+            <li>Check the sealing jaws, belts and air supply on a fixed schedule.</li>
+            <li>Store film and powder in a dry place, since humid monsoon weeks cause caking and weak seals.</li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Switch off the power and release air pressure before cleaning, and keep hands away from the screw and sealing jaws.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Planning a new packing line, or tired of scooping and weighing by hand? Send us your powder, pack size and daily output, and our team will help you shortlist a model.
+          </p>
+          <ul className="siddhi-list">
+            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
+          </ul>
+          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
+            <Link
+              href="/contact"
+              style={{
+                backgroundColor: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.65rem 1.4rem',
+                borderRadius: '6px',
+                fontWeight: 700,
+                fontSize: '0.95rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                textDecoration: 'none',
+              }}
+            >
+              Contact Us
+              <i className="fas fa-arrow-right"></i>
+            </Link>
+          </div>
 
           {/* Frequently Asked Questions */}
           <h3

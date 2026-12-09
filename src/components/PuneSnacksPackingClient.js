@@ -278,63 +278,6 @@ export default function PuneSnacksPackingClient() {
             <strong>Other types in the market:</strong> This is a general comparison, not a company offer. Large snack factories often use vertical form-fill-seal machines with multihead weighers, sometimes with nitrogen flushing to keep chips fresh. They suit very high volumes and cost far more. Some brands also use rotary machines for ready-made stand-up pouches. The machines above are a practical fit for small and mid-size units.
           </p>
 
-          {/* Installation and Maintenance Guide */}
-          <h3 className="siddhi-h3">
-            Installation and Maintenance Guide
-          </h3>
-          <h4 className="siddhi-h4">Installation steps</h4>
-          <ul className="siddhi-list">
-            <li>Place the machine on a flat, level floor close to a 220 V, 50 Hz supply with proper earthing. Leave space to load film and move finished pouches.</li>
-            <li>For pneumatic models, connect clean, dry compressed air at the pressure in the machine&#39;s specification.</li>
-            <li>Fit the film roll and the bag former that matches your pouch width. Then set pack length, speed and seal temperature on the controller.</li>
-            <li>Run a few empty pouches, then test with your snack. Weigh sample packs on a scale and adjust until they match the label.</li>
-          </ul>
-
-          <h4 className="siddhi-h4">Maintenance tips</h4>
-          <ul className="siddhi-list">
-            <li>Clean product-contact parts after every shift. Oil and crumbs from fried snacks build up fast and affect seal quality.</li>
-            <li>Check the sealing jaws and moving parts regularly, and lubricate them as per the manual. During Pune&#39;s humid monsoon months, keep film rolls dry so seals stay clean.</li>
-            <li>Keep a small set of common spares at the plant so a minor fault does not stop production.</li>
-          </ul>
-
-          <p className="siddhi-p">
-            <strong>Safety note:</strong> Switch off the power and air supply before cleaning or clearing a jam. Keep hands away from the sealing jaws, and allow only trained operators to run the machine.
-          </p>
-
-          {/* Order Now */}
-          <h3 className="siddhi-h3">
-            Order Now
-          </h3>
-          <p className="siddhi-p">
-            Looking for a snacks packing machine supplier in Pune? Send us your product, pouch size and expected output. We will reply with a suitable model and a quote.
-          </p>
-          <ul className="siddhi-list">
-            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
-            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
-            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
-            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
-          </ul>
-          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
-            <Link
-              href="/contact"
-              style={{
-                backgroundColor: 'var(--primary-color, #d31224)',
-                color: '#ffffff',
-                padding: '0.65rem 1.4rem',
-                borderRadius: '6px',
-                fontWeight: 700,
-                fontSize: '0.95rem',
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                textDecoration: 'none',
-              }}
-            >
-              Contact Us
-              <i className="fas fa-arrow-right"></i>
-            </Link>
-          </div>
-
           {/* Why Choose Snacks Packing Machine From Bhawani Machines? */}
           <h3 className="siddhi-h3">
             Why Choose Snacks Packing Machine From Bhawani Machines?
@@ -523,6 +466,63 @@ export default function PuneSnacksPackingClient() {
           <p className="siddhi-p">
             We are also a trader, so if you need packing equipment such as pouch packing machines or sealing equipment, we can arrange it and supply it on time. Snack makers, distributors and new start-ups in Pune are all welcome to get in touch. Speaking to one supplier for your complete line also helps avoid mismatched machines. To enquire, share your product, pouch size and expected output, and our team will guide you through the options. Call <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a> or write to <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a>. You are also welcome to visit us in Pune.
           </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+          <h4 className="siddhi-h4">Installation steps</h4>
+          <ul className="siddhi-list">
+            <li>Place the machine on a flat, level floor close to a 220 V, 50 Hz supply with proper earthing. Leave space to load film and move finished pouches.</li>
+            <li>For pneumatic models, connect clean, dry compressed air at the pressure in the machine&#39;s specification.</li>
+            <li>Fit the film roll and the bag former that matches your pouch width. Then set pack length, speed and seal temperature on the controller.</li>
+            <li>Run a few empty pouches, then test with your snack. Weigh sample packs on a scale and adjust until they match the label.</li>
+          </ul>
+
+          <h4 className="siddhi-h4">Maintenance tips</h4>
+          <ul className="siddhi-list">
+            <li>Clean product-contact parts after every shift. Oil and crumbs from fried snacks build up fast and affect seal quality.</li>
+            <li>Check the sealing jaws and moving parts regularly, and lubricate them as per the manual. During Pune&#39;s humid monsoon months, keep film rolls dry so seals stay clean.</li>
+            <li>Keep a small set of common spares at the plant so a minor fault does not stop production.</li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Switch off the power and air supply before cleaning or clearing a jam. Keep hands away from the sealing jaws, and allow only trained operators to run the machine.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Looking for a snacks packing machine supplier in Pune? Send us your product, pouch size and expected output. We will reply with a suitable model and a quote.
+          </p>
+          <ul className="siddhi-list">
+            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
+          </ul>
+          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
+            <Link
+              href="/contact"
+              style={{
+                backgroundColor: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.65rem 1.4rem',
+                borderRadius: '6px',
+                fontWeight: 700,
+                fontSize: '0.95rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                textDecoration: 'none',
+              }}
+            >
+              Contact Us
+              <i className="fas fa-arrow-right"></i>
+            </Link>
+          </div>
 
           {/* Frequently Asked Questions */}
           <h3

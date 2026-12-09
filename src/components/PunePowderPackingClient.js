@@ -263,81 +263,6 @@ export default function PunePowderPackingClient() {
             <strong>Other types in the market:</strong> Some units use volumetric cup fillers for free-flowing powders, which are simple but less precise for fine, fluffy powders. Others use multi-lane stick-pack machines for single-serve sachets, or nitrogen-flush systems for products that spoil when exposed to air. They suit specific needs and cost more. For most Pune packers, an auger machine is the practical starting point.
           </p>
 
-          {/* Installation and Maintenance Guide */}
-          <h3 className="siddhi-h3">
-            Installation and Maintenance Guide
-          </h3>
-
-          <h4 className="siddhi-h4">
-            Installation steps
-          </h4>
-          <ul className="siddhi-list">
-            <li>
-              Place the machine on a level, dry floor near a 220 V, 50 Hz power point. For the APF series, arrange compressed air at the pressure listed for your model.
-            </li>
-            <li>
-              Load the film roll and fit the bag former that matches your pouch width. Maximum film width is 260 mm on the APF-100, 340 mm on the APF-250 and 480 mm on the APF-1000.
-            </li>
-            <li>
-              Fit the auger screw that suits your powder, then set the fill weight, bag length and speed. Filler models like the TPF-300 and VPF-1000 are set from the touch screen.
-            </li>
-            <li>
-              Run trial packs with your own powder, weigh several of them and adjust until they match the label. Start full production only after this check.
-            </li>
-          </ul>
-
-          <h4 className="siddhi-h4">
-            Maintenance tips
-          </h4>
-          <ul className="siddhi-list">
-            <li>
-              Clean the hopper and auger after every shift and every product change, so flavors and colors never mix between batches.
-            </li>
-            <li>
-              In Pune&apos;s monsoon months, store powder in a dry place and drain moisture from the air line. Damp powder clumps and blocks the screw.
-            </li>
-            <li>
-              Check the sealing jaws, cutter and moving parts at regular intervals, and call our team when you notice weak seals or uneven weights.
-            </li>
-          </ul>
-
-          <p className="siddhi-p">
-            <strong>Safety note:</strong> Fine powders such as flour and some chemicals can burn if dust builds up. Keep the area clean and well ventilated. Switch off the power and release air pressure before cleaning or changing the screw.
-          </p>
-
-          {/* Order Now */}
-          <h3 className="siddhi-h3">
-            Order Now
-          </h3>
-          <p className="siddhi-p">
-            Ready to stop packing by the scoop? Tell us your powder, pack size and daily quantity, and we will suggest a model and send you a quote. We deliver from our Pune workshop, and export enquiries are welcome too.
-          </p>
-          <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '10px', padding: '1.15rem 1.35rem', marginBottom: '1.5rem' }}>
-            <ul className="siddhi-list" style={{ marginBottom: '0.85rem' }}>
-              <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
-              <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
-              <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
-              <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune – 411046</li>
-            </ul>
-            <Link
-              href="/contact"
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                background: 'var(--primary-color, #d31224)',
-                color: '#ffffff',
-                padding: '0.6rem 1.25rem',
-                borderRadius: '8px',
-                fontWeight: 700,
-                fontSize: '0.9rem',
-                textDecoration: 'none'
-              }}
-            >
-              Contact Us
-            </Link>
-          </div>
-
           {/* Why Choose Powder Packing Machines From Bhawani Machines? */}
           <h3 className="siddhi-h3">
             Why Choose Powder Packing Machines From Bhawani Machines?
@@ -526,6 +451,81 @@ export default function PunePowderPackingClient() {
           <p className="siddhi-p">
             Packing usually needs more than one machine. After the pouch is filled, you may need a sealer, a labelling machine, a conveyor or a date coder. As a trader, we can help you get all of this from one place, from pouch packers and band sealers to labelling machines and coding printers. New plant owners, resellers and packaging consultants in Pune are welcome to ask. Call <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a> or write to <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a>. You are also welcome to visit us in Pune.
           </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+
+          <h4 className="siddhi-h4">
+            Installation steps
+          </h4>
+          <ul className="siddhi-list">
+            <li>
+              Place the machine on a level, dry floor near a 220 V, 50 Hz power point. For the APF series, arrange compressed air at the pressure listed for your model.
+            </li>
+            <li>
+              Load the film roll and fit the bag former that matches your pouch width. Maximum film width is 260 mm on the APF-100, 340 mm on the APF-250 and 480 mm on the APF-1000.
+            </li>
+            <li>
+              Fit the auger screw that suits your powder, then set the fill weight, bag length and speed. Filler models like the TPF-300 and VPF-1000 are set from the touch screen.
+            </li>
+            <li>
+              Run trial packs with your own powder, weigh several of them and adjust until they match the label. Start full production only after this check.
+            </li>
+          </ul>
+
+          <h4 className="siddhi-h4">
+            Maintenance tips
+          </h4>
+          <ul className="siddhi-list">
+            <li>
+              Clean the hopper and auger after every shift and every product change, so flavors and colors never mix between batches.
+            </li>
+            <li>
+              In Pune&apos;s monsoon months, store powder in a dry place and drain moisture from the air line. Damp powder clumps and blocks the screw.
+            </li>
+            <li>
+              Check the sealing jaws, cutter and moving parts at regular intervals, and call our team when you notice weak seals or uneven weights.
+            </li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Fine powders such as flour and some chemicals can burn if dust builds up. Keep the area clean and well ventilated. Switch off the power and release air pressure before cleaning or changing the screw.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Ready to stop packing by the scoop? Tell us your powder, pack size and daily quantity, and we will suggest a model and send you a quote. We deliver from our Pune workshop, and export enquiries are welcome too.
+          </p>
+          <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '10px', padding: '1.15rem 1.35rem', marginBottom: '1.5rem' }}>
+            <ul className="siddhi-list" style={{ marginBottom: '0.85rem' }}>
+              <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+              <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+              <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+              <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune – 411046</li>
+            </ul>
+            <Link
+              href="/contact"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                background: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.6rem 1.25rem',
+                borderRadius: '8px',
+                fontWeight: 700,
+                fontSize: '0.9rem',
+                textDecoration: 'none'
+              }}
+            >
+              Contact Us
+            </Link>
+          </div>
 
           {/* Frequently Asked Questions */}
           <h3 className="siddhi-h3" style={{ display: 'flex', alignItems: 'center', gap: '0.55rem' }}>

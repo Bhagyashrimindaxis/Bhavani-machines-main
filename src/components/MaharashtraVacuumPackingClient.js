@@ -240,63 +240,6 @@ export default function MaharashtraVacuumPackingClient() {
             <strong>Other types in the market:</strong> This is a general comparison, not a company offer. Large plants sometimes use belt-type chamber machines, thermoforming lines or gas-flush systems for very high volumes, and light home use often relies on nozzle sealers. The machines above fit small and mid-size packers.
           </p>
 
-          {/* Installation and Maintenance Guide */}
-          <h3 className="siddhi-h3">
-            Installation and Maintenance Guide
-          </h3>
-          <h4 className="siddhi-h4">Installation steps</h4>
-          <ul className="siddhi-list">
-            <li>Place the machine on a level, firm surface with free space to open the lid and load pouches.</li>
-            <li>Check the supply: 220 V for the DZ single chamber models and 380 V for the double chamber models.</li>
-            <li>If your pump is oil-lubricated, check the oil level as the manual states before the first run.</li>
-            <li>Set the vacuum time and sealing temperature, then run test packs on your own film. Check the seal and vacuum before starting production.</li>
-          </ul>
-
-          <h4 className="siddhi-h4">Maintenance tips</h4>
-          <ul className="siddhi-list">
-            <li>Wipe the chamber and seal bar at the end of every shift, since leftover moisture and oil weaken the seal.</li>
-            <li>Inspect the sealing strip and gaskets for wear, and keep a simple log for pump service.</li>
-            <li>Store pouches dry. Monsoon and Konkan humidity can affect film and seal quality.</li>
-          </ul>
-
-          <p className="siddhi-p">
-            <strong>Safety note:</strong> Switch off and unplug the machine before cleaning, and keep hands away from the seal bars, which stay hot.
-          </p>
-
-          {/* Order Now */}
-          <h3 className="siddhi-h3">
-            Order Now
-          </h3>
-          <p className="siddhi-p">
-            Planning a new packing section or replacing a machine that no longer seals well? Send us your product, pouch size and daily volume, and our team will help you shortlist a model.
-          </p>
-          <ul className="siddhi-list">
-            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
-            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
-            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
-            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
-          </ul>
-          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
-            <Link
-              href="/contact"
-              style={{
-                backgroundColor: 'var(--primary-color, #d31224)',
-                color: '#ffffff',
-                padding: '0.65rem 1.4rem',
-                borderRadius: '6px',
-                fontWeight: 700,
-                fontSize: '0.95rem',
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                textDecoration: 'none',
-              }}
-            >
-              Contact Us
-              <i className="fas fa-arrow-right"></i>
-            </Link>
-          </div>
-
           {/* Why Choose Vacuum Packing Machine From Bhawani Machines? */}
           <h3 className="siddhi-h3">
             Why Choose Vacuum Packing Machine From Bhawani Machines?
@@ -497,6 +440,63 @@ export default function MaharashtraVacuumPackingClient() {
           <p className="siddhi-p">
             To enquire, contact Bhawani Machines with your product, pouch size and daily volume, and our team will walk you through the options.
           </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+          <h4 className="siddhi-h4">Installation steps</h4>
+          <ul className="siddhi-list">
+            <li>Place the machine on a level, firm surface with free space to open the lid and load pouches.</li>
+            <li>Check the supply: 220 V for the DZ single chamber models and 380 V for the double chamber models.</li>
+            <li>If your pump is oil-lubricated, check the oil level as the manual states before the first run.</li>
+            <li>Set the vacuum time and sealing temperature, then run test packs on your own film. Check the seal and vacuum before starting production.</li>
+          </ul>
+
+          <h4 className="siddhi-h4">Maintenance tips</h4>
+          <ul className="siddhi-list">
+            <li>Wipe the chamber and seal bar at the end of every shift, since leftover moisture and oil weaken the seal.</li>
+            <li>Inspect the sealing strip and gaskets for wear, and keep a simple log for pump service.</li>
+            <li>Store pouches dry. Monsoon and Konkan humidity can affect film and seal quality.</li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Switch off and unplug the machine before cleaning, and keep hands away from the seal bars, which stay hot.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Planning a new packing section or replacing a machine that no longer seals well? Send us your product, pouch size and daily volume, and our team will help you shortlist a model.
+          </p>
+          <ul className="siddhi-list">
+            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
+          </ul>
+          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
+            <Link
+              href="/contact"
+              style={{
+                backgroundColor: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.65rem 1.4rem',
+                borderRadius: '6px',
+                fontWeight: 700,
+                fontSize: '0.95rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                textDecoration: 'none',
+              }}
+            >
+              Contact Us
+              <i className="fas fa-arrow-right"></i>
+            </Link>
+          </div>
 
           {/* Frequently Asked Questions */}
           <h3

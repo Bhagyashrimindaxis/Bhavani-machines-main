@@ -104,9 +104,9 @@ export default function MaharashtraSemiAutoPouchPackingClient() {
           <div className="siddhi-top-grid">
             <div>
               <div className="siddhi-img-box">
-                <img 
+                <img
                   key={selectedImage.id}
-                  src={selectedImage.src} 
+                  src={selectedImage.src}
                   alt={selectedImage.alt}
                   title={selectedImage.alt}
                 />
@@ -124,10 +124,10 @@ export default function MaharashtraSemiAutoPouchPackingClient() {
                       className={`siddhi-thumb-btn ${isActive ? 'active' : ''}`}
                       title={img.name}
                     >
-                      <img 
-                        src={img.src} 
-                        alt={img.name} title={img.name} 
-                        style={{ width: '100%', height: '36px', objectFit: 'contain' }} 
+                      <img
+                        src={img.src}
+                        alt={img.name} title={img.name}
+                        style={{ width: '100%', height: '36px', objectFit: 'contain' }}
                       />
                       <span style={{ fontSize: '0.65rem', fontWeight: 600, color: isActive ? '#d31224' : '#64748b', whiteSpace: 'nowrap' }}>
                         {img.name}
@@ -279,63 +279,6 @@ export default function MaharashtraSemiAutoPouchPackingClient() {
           <p className="siddhi-p">
             <strong>Other types in the market:</strong> This is a general comparison, not a company offer. Many small packers start with a manual weigh-and-fill method and a foot-operated impulse sealer, which closes one pouch at a time. It costs less, but output depends heavily on the operator. A semi automatic filler adds steady dosing and a continuous sealer adds steady sealing speed.
           </p>
-
-          {/* Installation and Maintenance Guide */}
-          <h3 className="siddhi-h3">
-            Installation and Maintenance Guide
-          </h3>
-          <h4 className="siddhi-h4">Installation steps</h4>
-          <ul className="siddhi-list">
-            <li>Place the filler on a firm, level surface. For floor-standing models, check that the machine does not rock.</li>
-            <li>Position the band sealer so filled pouches can move from the filler to the sealer belt without long carrying.</li>
-            <li>Connect both machines to a 220V, 50 Hz supply and set the filling speed to slow, medium or fast.</li>
-            <li>Run test pouches, check the weight and seal quality, and fine-tune the settings before you start production.</li>
-          </ul>
-
-          <h4 className="siddhi-h4">Maintenance tips</h4>
-          <ul className="siddhi-list">
-            <li>Empty the hopper and wipe it clean when you change products, so flavours and powders do not mix.</li>
-            <li>Keep the infrared sensor and the sealing band clean, and check the belt for wear.</li>
-            <li>During humid monsoon weeks, watch seal quality and keep your film and product dry.</li>
-          </ul>
-
-          <p className="siddhi-p">
-            <strong>Safety note:</strong> Switch off the power before cleaning, and keep hands and loose clothing away from the heated sealing band.
-          </p>
-
-          {/* Order Now */}
-          <h3 className="siddhi-h3">
-            Order Now
-          </h3>
-          <p className="siddhi-p">
-            Ready to replace hand packing with a steady, accurate set-up? Tell us your product, pouch size and daily output, and we will recommend the right filler and sealer.
-          </p>
-          <ul className="siddhi-list">
-            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
-            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
-            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
-            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
-          </ul>
-          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
-            <Link
-              href="/contact"
-              style={{
-                backgroundColor: 'var(--primary-color, #d31224)',
-                color: '#ffffff',
-                padding: '0.65rem 1.4rem',
-                borderRadius: '6px',
-                fontWeight: 700,
-                fontSize: '0.95rem',
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                textDecoration: 'none',
-              }}
-            >
-              Get a Quote
-              <i className="fas fa-arrow-right"></i>
-            </Link>
-          </div>
 
           {/* Why Choose Semi Automatic Pouch Packing Machines From Bhawani Machines? */}
           <h3 className="siddhi-h3">
@@ -497,6 +440,63 @@ export default function MaharashtraSemiAutoPouchPackingClient() {
           <p className="siddhi-p">
             Looking to buy a semi-automatic pouch packing machine in Maharashtra? We handle orders for new packing set-ups and for businesses upgrading from hand packing. Tell us your product, the pouch size and the output you need, and we&#39;ll go through the right model, pricing and availability with you. You can reach us on +91 7038300451 or at info@bhawanimachines.com, and our team will help you choose.
           </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+          <h4 className="siddhi-h4">Installation steps</h4>
+          <ul className="siddhi-list">
+            <li>Place the filler on a firm, level surface. For floor-standing models, check that the machine does not rock.</li>
+            <li>Position the band sealer so filled pouches can move from the filler to the sealer belt without long carrying.</li>
+            <li>Connect both machines to a 220V, 50 Hz supply and set the filling speed to slow, medium or fast.</li>
+            <li>Run test pouches, check the weight and seal quality, and fine-tune the settings before you start production.</li>
+          </ul>
+
+          <h4 className="siddhi-h4">Maintenance tips</h4>
+          <ul className="siddhi-list">
+            <li>Empty the hopper and wipe it clean when you change products, so flavours and powders do not mix.</li>
+            <li>Keep the infrared sensor and the sealing band clean, and check the belt for wear.</li>
+            <li>During humid monsoon weeks, watch seal quality and keep your film and product dry.</li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Switch off the power before cleaning, and keep hands and loose clothing away from the heated sealing band.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Ready to replace hand packing with a steady, accurate set-up? Tell us your product, pouch size and daily output, and we will recommend the right filler and sealer.
+          </p>
+          <ul className="siddhi-list">
+            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
+          </ul>
+          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
+            <Link
+              href="/contact"
+              style={{
+                backgroundColor: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.65rem 1.4rem',
+                borderRadius: '6px',
+                fontWeight: 700,
+                fontSize: '0.95rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                textDecoration: 'none',
+              }}
+            >
+              Contact Us
+              <i className="fas fa-arrow-right"></i>
+            </Link>
+          </div>
 
           {/* Frequently Asked Questions */}
           <h3

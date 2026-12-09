@@ -263,81 +263,6 @@ export default function PuneLiquidPackingClient() {
             <strong>Other types in the market:</strong> Large bottling plants often use gravity or overflow fillers on rotary monoblock lines that fill, cap and convey at high speed. They suit very large volumes but need much more space, investment and trained staff. For most small and mid-size Pune units, a compact filler is the practical starting point.
           </p>
 
-          {/* Installation and Maintenance Guide */}
-          <h3 className="siddhi-h3">
-            Installation and Maintenance Guide
-          </h3>
-
-          <h4 className="siddhi-h4">
-            Installation steps
-          </h4>
-          <ul className="siddhi-list">
-            <li>
-              Place the machine on a stable, level table or floor near a 220 V, 50 Hz supply. For pneumatic models, arrange clean compressed air at 0.4 to 0.6 MPa.
-            </li>
-            <li>
-              Connect the suction hose to your product tank and fit the nozzle that matches the bottle neck. On the LT series, keep the tank within the 2 m suction limit.
-            </li>
-            <li>
-              Set the fill volume. On digital models, also set the speed and filling time. On pneumatic models, adjust the piston feed speed.
-            </li>
-            <li>
-              Run a test filled with water first to clear the air, then with your own liquid. Check the volume in a measuring jar and adjust before you start production.
-            </li>
-          </ul>
-
-          <h4 className="siddhi-h4">
-            Maintenance tips
-          </h4>
-          <ul className="siddhi-list">
-            <li>
-              Flush the hose and nozzle with clean water after every shift and every product change, so milk or juice residue does not sour inside.
-            </li>
-            <li>
-              In Pune&apos;s cooler winter mornings, oils and honey turn thicker and flow slowly. Lower the speed or warm the liquid slightly to keep fills steady.
-            </li>
-            <li>
-              Check hoses, seals and nozzles for wear or leaks, and keep moisture out of the compressed air line on pneumatic models.
-            </li>
-          </ul>
-
-          <p className="siddhi-p">
-            <strong>Safety note:</strong> Switch off the power and release air pressure before cleaning or changing the nozzle. Wipe spills quickly to avoid slips, and keep alcohol-based sanitizer away from heat and flames.
-          </p>
-
-          {/* Order Now */}
-          <h3 className="siddhi-h3">
-            Order Now
-          </h3>
-          <p className="siddhi-p">
-            Ready to stop filling bottles by hand? Tell us your liquid, bottle size and daily quantity, and we will suggest a model and send you a quote. We deliver from our Pune workshop, and export enquiries are welcome too.
-          </p>
-          <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '10px', padding: '1.15rem 1.35rem', marginBottom: '1.5rem' }}>
-            <ul className="siddhi-list" style={{ marginBottom: '0.85rem' }}>
-              <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
-              <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
-              <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
-              <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune – 411046</li>
-            </ul>
-            <Link
-              href="/contact"
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                background: 'var(--primary-color, #d31224)',
-                color: '#ffffff',
-                padding: '0.6rem 1.25rem',
-                borderRadius: '8px',
-                fontWeight: 700,
-                fontSize: '0.9rem',
-                textDecoration: 'none'
-              }}
-            >
-              Contact Us
-            </Link>
-          </div>
-
           {/* Why Choose Liquid Packing Machines From Bhawani Machines? */}
           <h3 className="siddhi-h3">
             Why Choose Liquid Packing Machines From Bhawani Machines?
@@ -526,6 +451,81 @@ export default function PuneLiquidPackingClient() {
           <p className="siddhi-p">
             Filling is just one step in a bottling line. After the liquid goes in, you will probably need a capper, a sealer, a labelling machine, a conveyor or a date coder. As a trader, we can help you get all of this from one place, from cap sealers and induction sealers to bottle labelling machines and coding printers. New plant owners, resellers and packaging consultants in Pune are welcome to ask. Call <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a> or write to <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a>. You are also welcome to visit us in Pune.
           </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+
+          <h4 className="siddhi-h4">
+            Installation steps
+          </h4>
+          <ul className="siddhi-list">
+            <li>
+              Place the machine on a stable, level table or floor near a 220 V, 50 Hz supply. For pneumatic models, arrange clean compressed air at 0.4 to 0.6 MPa.
+            </li>
+            <li>
+              Connect the suction hose to your product tank and fit the nozzle that matches the bottle neck. On the LT series, keep the tank within the 2 m suction limit.
+            </li>
+            <li>
+              Set the fill volume. On digital models, also set the speed and filling time. On pneumatic models, adjust the piston feed speed.
+            </li>
+            <li>
+              Run a test filled with water first to clear the air, then with your own liquid. Check the volume in a measuring jar and adjust before you start production.
+            </li>
+          </ul>
+
+          <h4 className="siddhi-h4">
+            Maintenance tips
+          </h4>
+          <ul className="siddhi-list">
+            <li>
+              Flush the hose and nozzle with clean water after every shift and every product change, so milk or juice residue does not sour inside.
+            </li>
+            <li>
+              In Pune&apos;s cooler winter mornings, oils and honey turn thicker and flow slowly. Lower the speed or warm the liquid slightly to keep fills steady.
+            </li>
+            <li>
+              Check hoses, seals and nozzles for wear or leaks, and keep moisture out of the compressed air line on pneumatic models.
+            </li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Switch off the power and release air pressure before cleaning or changing the nozzle. Wipe spills quickly to avoid slips, and keep alcohol-based sanitizer away from heat and flames.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Ready to stop filling bottles by hand? Tell us your liquid, bottle size and daily quantity, and we will suggest a model and send you a quote. We deliver from our Pune workshop, and export enquiries are welcome too.
+          </p>
+          <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '10px', padding: '1.15rem 1.35rem', marginBottom: '1.5rem' }}>
+            <ul className="siddhi-list" style={{ marginBottom: '0.85rem' }}>
+              <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+              <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+              <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+              <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune – 411046</li>
+            </ul>
+            <Link
+              href="/contact"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                background: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.6rem 1.25rem',
+                borderRadius: '8px',
+                fontWeight: 700,
+                fontSize: '0.9rem',
+                textDecoration: 'none'
+              }}
+            >
+              Contact Us
+            </Link>
+          </div>
 
           {/* Frequently Asked Questions */}
           <h3 className="siddhi-h3" style={{ display: 'flex', alignItems: 'center', gap: '0.55rem' }}>

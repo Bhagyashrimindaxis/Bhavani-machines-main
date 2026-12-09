@@ -244,63 +244,6 @@ export default function PuneVacuumPackingClient() {
             <strong>Other types in the market:</strong> Thermoforming machines form the tray and seal it in one line, and rotary machines fill premade pouches automatically. Both suit very high volumes and cost more. Most small and medium Pune units get better value from chamber machines.
           </p>
 
-          {/* Installation and Maintenance Guide */}
-          <h3 className="siddhi-h3">
-            Installation and Maintenance Guide
-          </h3>
-          <h4 className="siddhi-h4">Installation steps</h4>
-          <ul className="siddhi-list">
-            <li>Place the machine on a flat, firm bench or floor, away from water splash and direct sunlight. Leave some space around it for airflow and easy access to the pump.</li>
-            <li>Check the supply voltage against the machine plate and connect it to a properly earthed socket. Use a stabiliser if your area has frequent voltage swings.</li>
-            <li>Fill the vacuum pump with the recommended oil up to the marked level.</li>
-            <li>Run a test cycle with an empty bag, then adjust vacuum time and sealing time for your product and pouch thickness.</li>
-          </ul>
-
-          <h4 className="siddhi-h4">Maintenance tips</h4>
-          <ul className="siddhi-list">
-            <li>Wipe the chamber, lid gasket and sealing bar after every shift. Food residue weakens the seal.</li>
-            <li>Check pump oil every week and change it on schedule. Monsoon humidity in Pune can cloud the oil sooner, so check it more often in those months.</li>
-            <li>Replace worn sealing tape and the gasket as soon as seals look uneven or weak.</li>
-          </ul>
-
-          <p className="siddhi-p">
-            <strong>Safety note:</strong> Switch off and unplug the machine before cleaning or changing parts, and keep hands clear of the sealing bar during a cycle.
-          </p>
-
-          {/* Order Now */}
-          <h3 className="siddhi-h3">
-            Order Now
-          </h3>
-          <p className="siddhi-p">
-            Ready to pack better? Share your product, pouch size and daily volume with us, and we will quote you the right vacuum packing machine for your Pune unit. You can also ask about spares, service and delivery time when you call.
-          </p>
-          <ul className="siddhi-list">
-            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
-            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
-            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
-            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
-          </ul>
-          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
-            <Link
-              href="/contact"
-              style={{
-                backgroundColor: 'var(--primary-color, #d31224)',
-                color: '#ffffff',
-                padding: '0.65rem 1.4rem',
-                borderRadius: '6px',
-                fontWeight: 700,
-                fontSize: '0.95rem',
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                textDecoration: 'none',
-              }}
-            >
-              Contact Us
-              <i className="fas fa-arrow-right"></i>
-            </Link>
-          </div>
-
           {/* Why Choose Vacuum Packing Machine From Bhawani Machines? */}
           <h3 className="siddhi-h3">
             Why Choose Vacuum Packing Machine From Bhawani Machines?
@@ -493,6 +436,63 @@ export default function PuneVacuumPackingClient() {
           <p className="siddhi-p">
             We are a trader as well as a manufacturer, so along with vacuum packing machines we can supply other packaging equipment too. That way you can source more of your packing line from one place. Meat and seafood sellers, dry fruit packers, small manufacturers and distributors in Pune are all welcome to get in touch. Share your product, pouch size and daily quantity, and our team will walk you through the options. Call <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a> or write to <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a>. You are also welcome to visit us in Pune.
           </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+          <h4 className="siddhi-h4">Installation steps</h4>
+          <ul className="siddhi-list">
+            <li>Place the machine on a flat, firm bench or floor, away from water splash and direct sunlight. Leave some space around it for airflow and easy access to the pump.</li>
+            <li>Check the supply voltage against the machine plate and connect it to a properly earthed socket. Use a stabiliser if your area has frequent voltage swings.</li>
+            <li>Fill the vacuum pump with the recommended oil up to the marked level.</li>
+            <li>Run a test cycle with an empty bag, then adjust vacuum time and sealing time for your product and pouch thickness.</li>
+          </ul>
+
+          <h4 className="siddhi-h4">Maintenance tips</h4>
+          <ul className="siddhi-list">
+            <li>Wipe the chamber, lid gasket and sealing bar after every shift. Food residue weakens the seal.</li>
+            <li>Check pump oil every week and change it on schedule. Monsoon humidity in Pune can cloud the oil sooner, so check it more often in those months.</li>
+            <li>Replace worn sealing tape and the gasket as soon as seals look uneven or weak.</li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Switch off and unplug the machine before cleaning or changing parts, and keep hands clear of the sealing bar during a cycle.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Ready to pack better? Share your product, pouch size and daily volume with us, and we will quote you the right vacuum packing machine for your Pune unit. You can also ask about spares, service and delivery time when you call.
+          </p>
+          <ul className="siddhi-list">
+            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
+          </ul>
+          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
+            <Link
+              href="/contact"
+              style={{
+                backgroundColor: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.65rem 1.4rem',
+                borderRadius: '6px',
+                fontWeight: 700,
+                fontSize: '0.95rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                textDecoration: 'none',
+              }}
+            >
+              Contact Us
+              <i className="fas fa-arrow-right"></i>
+            </Link>
+          </div>
 
           {/* Frequently Asked Questions */}
           <h3

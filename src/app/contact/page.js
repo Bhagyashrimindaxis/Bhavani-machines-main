@@ -11,19 +11,21 @@ export default function ContactPage() {
   return (
     <div className="contact-page">
       {/* Contact Page Hero */}
-      <section style={{ backgroundColor: '#fff', padding: '24px 0 16px', position: 'relative', borderBottom: '1px solid #edf2f7' }}>
-        <div className="header-container" style={{ position: 'relative', zIndex: 2 }}>
-          <nav className="contact-breadcrumb" aria-label="Breadcrumb">
-            <Link href="/">Home</Link>
-            <i className="fas fa-chevron-right"></i>
-            <span className="current">Contact Us</span>
+      <section
+        className="about-page-hero"
+        style={{ backgroundImage: "url('/about-hero-01111.webp')" }}
+        role="img"
+        aria-label="Contact Bhawani Machines"
+        title="Contact Bhawani Machines"
+      >
+        <div className="about-hero-inner">
+          <nav className="about-breadcrumb" aria-label="Breadcrumb">
+            <Link href="/">Home</Link> <span>/</span> <span>Contact Us</span>
           </nav>
-          <div className="text-center" style={{ marginTop: '0.5rem' }}>
-            <h1 className="section-title" style={{ color: 'var(--secondary-color)', margin: '0 auto', fontSize: '3.2rem', fontWeight: 900, display: 'inline-block', position: 'relative' }}>
-              Contact Us
-              <div style={{ position: 'absolute', bottom: '-4px', left: '50%', transform: 'translateX(-50%)', width: '60px', height: '4px', backgroundColor: 'var(--primary-color)', borderRadius: '2px' }}></div>
-            </h1>
-          </div>
+          <h1 className="about-hero-heading">Contact Us</h1>
+          <p className="about-hero-desc">
+            Reach out to our experts for inquiries, support, or custom industrial machinery solutions.
+          </p>
         </div>
       </section>
 

@@ -256,63 +256,6 @@ export default function PuneCountingPackingClient() {
             <strong>Other types in the market:</strong> Large food factories often use multihead weighers with vertical form-fill-seal machines for very high-speed snack packing. Pharma and electronics units use tablet or cup counters for tiny items. These systems cost more, need more space and usually need trained technicians. For most small and mid-size units, a compact pouch machine like ours is easier to start with.
           </p>
 
-          {/* Installation and Maintenance Guide */}
-          <h3 className="siddhi-h3">
-            Installation and Maintenance Guide
-          </h3>
-          <h4 className="siddhi-h4">Installation steps</h4>
-          <ul className="siddhi-list">
-            <li>Choose a level, dry spot near a 220 V, 50 Hz power point, with room to load product and collect packed pouches. For pneumatic models, arrange a clean air supply of 0.4 to 0.6 MPa.</li>
-            <li>Fix the machine in place, load the film roll and fit the bag former that matches your pouch width. Maximum film width is 240 mm on the 100 series and 420 mm on the AGF-1000.</li>
-            <li>Set the pouch length, sealing temperature and fill quantity from the control panel. Our team will show you how.</li>
-            <li>Run trial pouches with your own product, weigh a few and adjust until they match the label. Start full production only after this check.</li>
-          </ul>
-
-          <h4 className="siddhi-h4">Maintenance tips</h4>
-          <ul className="siddhi-list">
-            <li>Clean the hopper, sealing jaws and sensors after every shift, so dust and leftover product do not affect dosing or seal quality.</li>
-            <li>During Pune&#39;s monsoon months, keep flour and powders in a dry place, and drain moisture from the air line on pneumatic models.</li>
-            <li>Check the sealing jaws, cutter and moving parts at regular intervals. Call our service team if you notice weak seals or uneven fills.</li>
-          </ul>
-
-          <p className="siddhi-p">
-            <strong>Safety note:</strong> Switch off the power and release air pressure before cleaning or changing the bag. Keep hands away from the sealing jaws while the machine is running.
-          </p>
-
-          {/* Order Now */}
-          <h3 className="siddhi-h3">
-            Order Now
-          </h3>
-          <p className="siddhi-p">
-            Ready to stop counting pouches by hand? Tell us your product, pouch size and daily quantity, and we will recommend a model and send you a quote. We deliver from our Pune workshop, and export enquiries are welcome too.
-          </p>
-          <ul className="siddhi-list">
-            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
-            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
-            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
-            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
-          </ul>
-          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
-            <Link
-              href="/contact"
-              style={{
-                backgroundColor: 'var(--primary-color, #d31224)',
-                color: '#ffffff',
-                padding: '0.65rem 1.4rem',
-                borderRadius: '6px',
-                fontWeight: 700,
-                fontSize: '0.95rem',
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                textDecoration: 'none',
-              }}
-            >
-              Contact Us
-              <i className="fas fa-arrow-right"></i>
-            </Link>
-          </div>
-
           {/* Why Choose Automatic Counting and Packing Machine From Bhawani Machines? */}
           <h3 className="siddhi-h3">
             Why Choose Automatic Counting and Packing Machine From Bhawani Machines?
@@ -505,6 +448,63 @@ export default function PuneCountingPackingClient() {
           <p className="siddhi-p">
             We are also a trader, so besides the packing machine we can supply sealing, coding and carton packing equipment, which lets you complete your line with one supplier. Dry fruit sellers, grain packers, hardware distributors and new packaging startups in Pune are welcome to get in touch. Share your product, pouch size and daily quantity, and our team will take you through the options. Call <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a> or write to <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a>. You are also welcome to visit us in Pune.
           </p>
+
+          {/* Installation and Maintenance Guide */}
+          <h3 className="siddhi-h3">
+            Installation and Maintenance Guide
+          </h3>
+          <h4 className="siddhi-h4">Installation steps</h4>
+          <ul className="siddhi-list">
+            <li>Choose a level, dry spot near a 220 V, 50 Hz power point, with room to load product and collect packed pouches. For pneumatic models, arrange a clean air supply of 0.4 to 0.6 MPa.</li>
+            <li>Fix the machine in place, load the film roll and fit the bag former that matches your pouch width. Maximum film width is 240 mm on the 100 series and 420 mm on the AGF-1000.</li>
+            <li>Set the pouch length, sealing temperature and fill quantity from the control panel. Our team will show you how.</li>
+            <li>Run trial pouches with your own product, weigh a few and adjust until they match the label. Start full production only after this check.</li>
+          </ul>
+
+          <h4 className="siddhi-h4">Maintenance tips</h4>
+          <ul className="siddhi-list">
+            <li>Clean the hopper, sealing jaws and sensors after every shift, so dust and leftover product do not affect dosing or seal quality.</li>
+            <li>During Pune&#39;s monsoon months, keep flour and powders in a dry place, and drain moisture from the air line on pneumatic models.</li>
+            <li>Check the sealing jaws, cutter and moving parts at regular intervals. Call our service team if you notice weak seals or uneven fills.</li>
+          </ul>
+
+          <p className="siddhi-p">
+            <strong>Safety note:</strong> Switch off the power and release air pressure before cleaning or changing the bag. Keep hands away from the sealing jaws while the machine is running.
+          </p>
+
+          {/* Order Now */}
+          <h3 className="siddhi-h3">
+            Order Now
+          </h3>
+          <p className="siddhi-p">
+            Ready to stop counting pouches by hand? Tell us your product, pouch size and daily quantity, and we will recommend a model and send you a quote. We deliver from our Pune workshop, and export enquiries are welcome too.
+          </p>
+          <ul className="siddhi-list">
+            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
+          </ul>
+          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
+            <Link
+              href="/contact"
+              style={{
+                backgroundColor: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.65rem 1.4rem',
+                borderRadius: '6px',
+                fontWeight: 700,
+                fontSize: '0.95rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                textDecoration: 'none',
+              }}
+            >
+              Contact Us
+              <i className="fas fa-arrow-right"></i>
+            </Link>
+          </div>
 
           {/* Frequently Asked Questions */}
           <h3
