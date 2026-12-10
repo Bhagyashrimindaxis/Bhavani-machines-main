@@ -3,8 +3,8 @@ import Link from 'next/link';
 import ContactForm from '@/components/ContactForm';
 
 export const metadata = {
-  title: 'Contact Us - Bhawani Machines',
-  description: 'Get in touch with Bhawani Machines for all your industrial machinery needs. Contact our team in Pune today.',
+  title: "Contact Bhawani Machines | Packaging Machinery in Pune",
+  description: "Contact Bhawani Machines, packaging and food processing machinery manufacturer and supplier in Pune. Call +91 7038300451 or WhatsApp for a free quote today.",
 };
 
 export default function ContactPage() {

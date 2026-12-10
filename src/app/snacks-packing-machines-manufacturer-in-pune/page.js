@@ -1,7 +1,7 @@
 import PuneSnacksPackingClient from '@/components/PuneSnacksPackingClient';
 
 export const metadata = {
-  title: 'Snacks Packing Machine Manufacturer in Pune | Bhawani Machines',
+  title: "Snacks Packing Machines Manufacturer In Pune|Bhawani Machine",
   description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Snacks Packing Machines in Pune. High-speed multi-head pouch packers & BG350 flow wrap machines.',
   keywords: [
     'Snacks Packing Machine Manufacturer in Pune',

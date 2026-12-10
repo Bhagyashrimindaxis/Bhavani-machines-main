@@ -1,7 +1,7 @@
 import MaharashtraSnacksPackingClient from '@/components/MaharashtraSnacksPackingClient';
 
 export const metadata = {
-  title: 'Snacks Packing Machine Manufacturer in Maharashtra | Bhawani Machines',
+  title: "Snacks Packing Machines Manufacturer In Maharashtra|Visit Now",
   description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Snacks Packing Machines (flow wrap and vertical pouch packing machines for chips, namkeen, wafers, nuts) in Maharashtra.',
   keywords: [
     'Snacks Packing Machine Manufacturer in Maharashtra',

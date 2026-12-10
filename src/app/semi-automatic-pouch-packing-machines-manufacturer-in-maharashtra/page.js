@@ -1,7 +1,7 @@
 import MaharashtraSemiAutoPouchPackingClient from '@/components/MaharashtraSemiAutoPouchPackingClient';
 
 export const metadata = {
-  title: 'Semi Automatic Pouch Packing Machine Manufacturer in Maharashtra | Bhawani Machines',
+  title: "Semi Automatic Pouch Packing Machines Manufacturer In Maharashtra",
   description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Semi Automatic Pouch Packing Machines (GF Series particle fillers and continuous band sealers) in Maharashtra.',
   keywords: [
     'Semi Automatic Pouch Packing Machine Manufacturer in Maharashtra',

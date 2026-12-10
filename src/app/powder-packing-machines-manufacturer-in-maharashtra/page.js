@@ -1,7 +1,7 @@
 import MaharashtraPowderPackingClient from '@/components/MaharashtraPowderPackingClient';
 
 export const metadata = {
-  title: 'Powder Packing Machine Manufacturer in Maharashtra | Bhawani Machines',
+  title: "Powder Packing Machines Manufacturer In Maharashtra|Visit Now",
   description: 'Bhavani Machines is a leading manufacturer, supplier, and trader of Powder Packing Machines (APF Series: APF-100, APF-250, APF-1000 auger powder fillers) in Maharashtra.',
   keywords: [
     'Powder Packing Machine Manufacturer in Maharashtra',

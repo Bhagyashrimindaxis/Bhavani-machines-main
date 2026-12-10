@@ -1,7 +1,7 @@
 import PunePowderPackingClient from '@/components/PunePowderPackingClient';
 
 export const metadata = {
-  title: 'Powder Packing Machine Manufacturer in Pune | Bhawani Machines',
+  title: "Powder Packing Machines Manufacturer In Pune|Bhawani Machine",
   description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Powder Packing Machines in Pune. APF Series automatic auger screw powder form-fill-seal machines.',
   keywords: [
     'Powder Packing Machine Manufacturer in Pune',

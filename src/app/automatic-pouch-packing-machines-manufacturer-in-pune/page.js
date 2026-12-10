@@ -1,7 +1,7 @@
 import PunePouchPackingClient from '@/components/PunePouchPackingClient';
 
 export const metadata = {
-  title: 'Automatic Pouch Packing Machine Manufacturer in Pune | Bhawani Machines',
+  title: "Automatic Pouch Packing Machines Manufacturer In Pune|Call Now",
   description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Automatic Pouch Packing Machines in Pune. Form-fill-seal machines from 100 to 5000 Series & Four Head.',
   keywords: [
     'Automatic Pouch Packing Machine Manufacturer in Pune',

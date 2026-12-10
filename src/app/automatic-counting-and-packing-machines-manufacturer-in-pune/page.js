@@ -1,7 +1,7 @@
 import PuneCountingPackingClient from '@/components/PuneCountingPackingClient';
 
 export const metadata = {
-  title: 'Automatic Counting and Packing Machine Manufacturer in Pune | Bhawani Machines',
+  title: "Automatic Counting And Packing Machines Manufacturer In Pune",
   description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Automatic Counting and Packing Machines in Pune. Single, double, and four head packaging machinery.',
   keywords: [
     'Automatic Counting and Packing Machine Manufacturer in Pune',

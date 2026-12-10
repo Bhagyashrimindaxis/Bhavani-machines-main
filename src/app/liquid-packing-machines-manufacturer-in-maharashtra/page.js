@@ -1,7 +1,7 @@
 import MaharashtraLiquidPackingClient from '@/components/MaharashtraLiquidPackingClient';
 
 export const metadata = {
-  title: 'Liquid Packing Machine Manufacturer in Maharashtra | Bhawani Machines',
+  title: "Liquid Packing Machines Manufacturer In Maharashtra|Visit Now",
   description: 'Bhavani Machines is a leading manufacturer, supplier, and trader of Liquid Packing Machines (LT Series: LT-130 single head & LT-130D double head digital liquid fillers) in Maharashtra.',
   keywords: [
     'Liquid Packing Machine Manufacturer in Maharashtra',

@@ -501,57 +501,65 @@ export default function PunePowderPackingClient() {
           <p className="siddhi-p">
             Ready to stop packing by the scoop? Tell us your powder, pack size and daily quantity, and we will suggest a model and send you a quote. We deliver from our Pune workshop, and export enquiries are welcome too.
           </p>
-          <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '10px', padding: '1.15rem 1.35rem', marginBottom: '1.5rem' }}>
-            <ul className="siddhi-list" style={{ marginBottom: '0.85rem' }}>
-              <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
-              <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
-              <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
-              <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune – 411046</li>
-            </ul>
+          <ul className="siddhi-list">
+            <li><strong>Phone:</strong> <a href="tel:+917038300451" style={{ color: '#d31224', fontWeight: 600 }}>+91 7038300451</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/917517950451" target="_blank" rel="noopener noreferrer" style={{ color: '#d31224', fontWeight: 600 }}>+91 7517950451</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@bhawanimachines.com" style={{ color: '#d31224', fontWeight: 600 }}>info@bhawanimachines.com</a></li>
+            <li><strong>Address:</strong> Ambegaon Bk., Dalvinagar, Katraj-Narhe Road, Pune &#8211; 411046</li>
+          </ul>
+          <div style={{ marginTop: '0.5rem', marginBottom: '1.5rem' }}>
             <Link
               href="/contact"
               style={{
+                backgroundColor: 'var(--primary-color, #d31224)',
+                color: '#ffffff',
+                padding: '0.65rem 1.4rem',
+                borderRadius: '6px',
+                fontWeight: 700,
+                fontSize: '0.95rem',
                 display: 'inline-flex',
                 alignItems: 'center',
-                justifyContent: 'center',
-                background: 'var(--primary-color, #d31224)',
-                color: '#ffffff',
-                padding: '0.6rem 1.25rem',
-                borderRadius: '8px',
-                fontWeight: 700,
-                fontSize: '0.9rem',
-                textDecoration: 'none'
+                gap: '8px',
+                textDecoration: 'none',
               }}
             >
               Contact Us
+              <i className="fas fa-arrow-right"></i>
             </Link>
           </div>
 
           {/* Frequently Asked Questions */}
-          <h3 className="siddhi-h3" style={{ display: 'flex', alignItems: 'center', gap: '0.55rem' }}>
-            <span style={{ display: 'inline-block', width: '4px', height: '1.25rem', background: '#d31224', borderRadius: '2px' }} />
-            Frequently Asked Questions – FAQ
+          <h3
+            className="siddhi-h3"
+            style={{
+              backgroundColor: '#f8fafc',
+              borderLeft: '4px solid var(--primary-color, #d31224)',
+              padding: '0.65rem 1rem',
+              borderRadius: '4px',
+              marginBottom: '1rem',
+            }}
+          >
+            Frequently Asked Questions &#8211; FAQ
           </h3>
 
-          <div style={{ marginTop: '1rem', display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginTop: '1rem' }}>
             {faqs.map((faq, idx) => {
               const isOpen = openFaqIndex === idx;
               return (
                 <div
                   key={faq.q}
-                  className="siddhi-faq-item"
                   style={{
-                    marginBottom: 0,
-                    padding: 0,
-                    borderColor: isOpen ? '#d31224' : '#e2e8f0',
-                    background: isOpen ? '#ffffff' : '#f8fafc',
-                    transition: 'border-color 0.2s ease, background 0.2s ease'
+                    border: `1px solid ${isOpen ? 'var(--primary-color, #d31224)' : '#e2e8f0'}`,
+                    borderRadius: '8px',
+                    backgroundColor: '#ffffff',
+                    overflow: 'hidden',
+                    transition: 'border-color 0.2s ease',
                   }}
                 >
                   <button
                     type="button"
+                    onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
                     aria-expanded={isOpen}
-                    onClick={() => setOpenFaqIndex(isOpen ? -1 : idx)}
                     style={{
                       width: '100%',
                       display: 'flex',
@@ -563,33 +571,25 @@ export default function PunePowderPackingClient() {
                       border: 'none',
                       textAlign: 'left',
                       cursor: 'pointer',
-                      fontSize: '0.97rem',
+                      fontSize: '1.02rem',
                       fontWeight: 700,
-                      color: '#0f172a'
+                      color: '#071b2f',
                     }}
                   >
                     <span>{idx + 1}. {faq.q}</span>
-                    <svg
-                      viewBox="0 0 24 24"
-                      width="18"
-                      height="18"
-                      fill="none"
-                      stroke="#d31224"
-                      strokeWidth="2.5"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
+                    <i
+                      className="fas fa-chevron-down"
                       style={{
-                        flexShrink: 0,
+                        color: 'var(--primary-color, #d31224)',
+                        fontSize: '0.9rem',
                         transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                        transition: 'transform 0.2s ease'
+                        transition: 'transform 0.2s ease',
+                        flexShrink: 0,
                       }}
-                      aria-hidden="true"
-                    >
-                      <polyline points="6 9 12 15 18 9" />
-                    </svg>
+                    ></i>
                   </button>
                   {isOpen && (
-                    <div style={{ padding: '0 1.25rem 1rem 1.25rem' }}>
+                    <div style={{ padding: '0 1.25rem 1.1rem' }}>
                       <p className="siddhi-faq-a" style={{ margin: 0 }}>
                         {faq.a}
                       </p>

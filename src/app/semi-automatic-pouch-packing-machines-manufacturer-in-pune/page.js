@@ -1,7 +1,7 @@
 import PuneSemiAutoPouchPackingClient from '@/components/PuneSemiAutoPouchPackingClient';
 
 export const metadata = {
-  title: 'Semi Automatic Pouch Packing Machine Manufacturer in Pune | Bhawani Machines',
+  title: "Semi Automatic Pouch Packing Machines Manufacturer In Pune",
   description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Semi Automatic Pouch Packing Machines in Pune. GF Series particle fillers and continuous band sealers.',
   keywords: [
     'Semi Automatic Pouch Packing Machine Manufacturer in Pune',

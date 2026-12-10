@@ -1,7 +1,7 @@
 import PuneVacuumPackingClient from '@/components/PuneVacuumPackingClient';
 
 export const metadata = {
-  title: 'Vacuum Packing Machine Manufacturer in Pune | Bhawani Machines',
+  title: "Vacuum Packing Machines Manufacturer In Pune|Bhawani Machine",
   description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Vacuum Packing Machines in Pune. Single chamber DZ series & double chamber industrial packaging machines.',
   keywords: [
     'Vacuum Packing Machine Manufacturer in Pune',

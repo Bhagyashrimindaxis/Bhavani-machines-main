@@ -1,7 +1,7 @@
 import MaharashtraCountingPackingClient from '@/components/MaharashtraCountingPackingClient';
 
 export const metadata = {
-  title: 'Automatic Counting and Packing Machine Manufacturer in Maharashtra | Bhawani Machines',
+  title: "Automatic Counting And Packing Machines Manufacturer In Maharashtra",
   description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Automatic Counting and Packing Machines (single, double, and four head optical counting and pouch packaging machines) in Maharashtra.',
   keywords: [
     'Automatic Counting and Packing Machine Manufacturer in Maharashtra',
