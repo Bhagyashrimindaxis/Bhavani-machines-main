@@ -2,7 +2,7 @@ import MaharashtraVacuumPackingClient from '@/components/MaharashtraVacuumPackin
 
 export const metadata = {
   title: "Vacuum Packing Machines Manufacturer In Maharashtra|Visit Now",
-  description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Vacuum Packing Machines (DZ series single chamber, tabletop, and heavy double chamber machines) in Maharashtra.',
+  description: "Bhawani Machines is trusted Vacuum Packing Machines Manufacturer In Maharashtra and Supplier, Dealer of vacuum sealing machines In Pune, Get a quote now",
   keywords: [
     'Vacuum Packing Machine Manufacturer in Maharashtra',
     'Vacuum Packing Machine Supplier in Maharashtra',

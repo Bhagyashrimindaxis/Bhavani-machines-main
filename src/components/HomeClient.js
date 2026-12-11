@@ -148,9 +148,7 @@ export default function Home() {
         <div className="hero-content-wrapper">
           <div className="hero-text">
             <span className="hero-pre-title">Engineering Solutions For A Better Tomorrow</span>
-            <h1 className="hero-title">
-              Trusted Machinery for a Stronger, Smarter Business
-            </h1>
+            <h1 className="hero-title">Pouch Packing Machines Supplier In Pune</h1>
             <p className="hero-subtitle">
               Bhawani Machines delivers high-quality, reliable and efficient machinery for Food Processing, Packaging, Atta Plants and Cattle Feed Plants, helping businesses grow with innovation and trust.
             </p>

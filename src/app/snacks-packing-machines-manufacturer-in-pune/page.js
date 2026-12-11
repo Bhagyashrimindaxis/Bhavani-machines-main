@@ -2,7 +2,7 @@ import PuneSnacksPackingClient from '@/components/PuneSnacksPackingClient';
 
 export const metadata = {
   title: "Snacks Packing Machines Manufacturer In Pune|Bhawani Machine",
-  description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Snacks Packing Machines in Pune. High-speed multi-head pouch packers & BG350 flow wrap machines.',
+  description: "Bhawani Machines is trusted Snacks Packing Machines Manufacturer In Pune and Supplier, Dealer of Namkeen Packaging Machine In Maharashtra,Get a Quote Now",
   keywords: [
     'Snacks Packing Machine Manufacturer in Pune',
     'Snacks Packing Machine Supplier in Pune',

@@ -23,7 +23,6 @@ export default function LocationToggle() {
   // Exclude static corporate pages like Home, About, Contact, Gallery
   const isNonProductPage =
     !pathname ||
-    pathname === '/' ||
     pathname === '/about' ||
     pathname === '/about/' ||
     pathname === '/contact' ||
@@ -51,26 +50,11 @@ export default function LocationToggle() {
             role="button" 
             tabIndex={0} 
             aria-expanded={isOpen}
+            style={{ justifyContent: 'center' }}
           >
             <div className="location-header-title">
-              <span className="location-pin-icon">
-                <i className="fas fa-map-marker-alt"></i>
-              </span>
               <span className="location-heading-text">Location</span>
             </div>
-
-            <button 
-              type="button" 
-              className="location-close-btn" 
-              onClick={(e) => {
-                e.stopPropagation();
-                handleToggle();
-              }}
-              aria-label={isOpen ? 'Close Location Menu' : 'Open Location Menu'}
-            >
-              <span>Choose Location</span>
-              <i className={`fas ${isOpen ? 'fa-chevron-up' : 'fa-chevron-down'}`}></i>
-            </button>
           </div>
 
           {/* Collapsible Location Columns Content */}

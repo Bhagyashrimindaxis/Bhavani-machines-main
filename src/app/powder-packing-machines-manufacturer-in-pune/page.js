@@ -2,7 +2,7 @@ import PunePowderPackingClient from '@/components/PunePowderPackingClient';
 
 export const metadata = {
   title: "Powder Packing Machines Manufacturer In Pune|Bhawani Machine",
-  description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Powder Packing Machines in Pune. APF Series automatic auger screw powder form-fill-seal machines.',
+  description: "Bhawani Machines is trusted Powder Packing Machines Manufacturer In Pune and Supplier, Dealer of Powder Filling Machines In Maharashtra, Get a quote Now",
   keywords: [
     'Powder Packing Machine Manufacturer in Pune',
     'Powder Packing Machine Supplier in Pune',

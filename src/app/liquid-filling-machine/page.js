@@ -31,9 +31,9 @@ export default function LiquidFillingMachinePage() {
       <section className="product-header-section bg-light" style={{ padding: '4rem 0', borderBottom: '1px solid #eaeaea' }}>
         <div className="container">
           <div className="breadcrumbs" style={{ fontSize: '0.9rem', color: '#666', marginBottom: '1rem' }}>
-            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Liquid Type</span>
+            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Digital Liquid Filling Machine (LT-130 &amp; LT-130D)</span>
           </div>
-          <h1 className="section-title text-center" style={{ margin: '0', fontSize: '2.5rem' }}>Digital Liquid Filling Machine</h1>
+          <h1 className="section-title text-center" style={{ margin: '0', fontSize: '2.5rem' }}>Digital Liquid Filling Machine (LT-130 &amp; LT-130D)</h1>
           <p style={{ color: 'var(--text-light)', fontSize: '1.1rem', marginTop: '10px' }}>Single Head & Double Head Models: LT-130 & LT-130D</p>
         </div>
       </section>

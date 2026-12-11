@@ -100,9 +100,9 @@ export default function AutomaticCartonPackingLinePage() {
       <section className="product-header-section bg-light" style={{ padding: '4rem 0', borderBottom: '1px solid #eaeaea' }}>
         <div className="container">
           <div className="breadcrumbs" style={{ fontSize: '0.9rem', color: '#666', marginBottom: '1rem' }}>
-            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Automatic Carton Packing Line</span>
+            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Automatic Carton Packing Line: Case Erector, Sealer &amp; Strapper</span>
           </div>
-          <h1 className="section-title text-center" style={{ margin: '0', fontSize: '2.5rem' }}>Automatic Carton Packing Line</h1>
+          <h1 className="section-title text-center" style={{ margin: '0', fontSize: '2.5rem' }}>Automatic Carton Packing Line: Case Erector, Sealer &amp; Strapper</h1>
           <p style={{ color: 'var(--text-light)', fontSize: '1.1rem', marginTop: '10px' }}>A complete, high-speed automated packaging solution</p>
         </div>
       </section>

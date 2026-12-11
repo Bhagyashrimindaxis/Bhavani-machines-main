@@ -79,7 +79,30 @@ export default function Footer() {
       <div className="footer-bottom">
         <div className="container">
           <p>&copy; {new Date().getFullYear()} Bhawani Machines. All Rights Reserved.</p>
-          <p>Developed By <a href="https://mindaxisinnovation.com/" target="_blank" rel="noopener noreferrer">MindAxis Innovation Pvt Ltd.</a></p>
+          <p style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '10px', flexWrap: 'wrap' }}>
+            <span>Developed by</span>
+            <a
+              href="https://mindaxisinnovation.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="MindAxis Innovation Pvt Ltd."
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                background: '#ffffff',
+                padding: '4px 10px',
+                borderRadius: '6px',
+                boxShadow: '0 2px 8px rgba(0, 0, 0, 0.2)',
+                lineHeight: 0,
+              }}
+            >
+              <img
+                src="/images/mindaxis-logo.webp"
+                alt="MindAxis Innovation Pvt Ltd."
+                style={{ height: '28px', width: 'auto', display: 'block' }}
+              />
+            </a>
+          </p>
         </div>
       </div>
     </footer>

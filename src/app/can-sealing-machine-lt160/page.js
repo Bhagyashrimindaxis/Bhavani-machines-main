@@ -7,9 +7,9 @@ export default function CanSealingMachinePage() {
       <section className="product-header-section bg-light" style={{ padding: '4rem 0', borderBottom: '1px solid #eaeaea' }}>
         <div className="container">
           <div className="breadcrumbs" style={{ fontSize: '0.9rem', color: '#666', marginBottom: '1rem' }}>
-            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Can Sealing Machine</span>
+            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Can Sealing Machine for Paper &amp; Tin Cans (LT-160)</span>
           </div>
-          <h1 className="section-title text-center" style={{ margin: '0', fontSize: '2.5rem' }}>Can Sealing Machine</h1>
+          <h1 className="section-title text-center" style={{ margin: '0', fontSize: '2.5rem' }}>Can Sealing Machine for Paper &amp; Tin Cans (LT-160)</h1>
           <p style={{ color: 'var(--text-light)', fontSize: '1.1rem', marginTop: '10px' }}>Model LT-160</p>
         </div>
       </section>

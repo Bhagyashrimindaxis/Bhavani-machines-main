@@ -2,7 +2,7 @@ import PuneLiquidPackingClient from '@/components/PuneLiquidPackingClient';
 
 export const metadata = {
   title: "Liquid Packing Machines Manufacturer In Pune|Bhawani Machine",
-  description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Liquid Packing Machines in Pune. Single & double head digital liquid filling machines from 5 ml to 3500 ml.',
+  description: "Bhawani Machines is trusted Liquid Packing Machines Manufacturer In Pune and Supplier, Dealer of Liquid Filling Packaging Machines In Maharashtra,Get a Quote",
   keywords: [
     'Liquid Packing Machine Manufacturer in Pune',
     'Liquid Packing Machine Supplier in Pune',

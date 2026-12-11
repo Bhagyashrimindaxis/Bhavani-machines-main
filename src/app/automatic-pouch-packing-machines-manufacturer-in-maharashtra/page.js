@@ -2,7 +2,7 @@ import MaharashtraPouchPackingClient from '@/components/MaharashtraPouchPackingC
 
 export const metadata = {
   title: "Automatic Pouch Packing Machines Manufacturer In Maharashtra",
-  description: 'Bhawani Machines is a leading manufacturer, supplier, and trader of Automatic Pouch Packing Machines in Maharashtra. Form-fill-seal machines from 100 to 5000 Series & Four Head.',
+  description: "Bhawani Machines is trusted Automatic Pouch Packing Machines Manufacturer In Maharashtra and Supplier, Dealer of Pouch Packaging Machines In Pune, Get a quote",
   keywords: [
     'Automatic Pouch Packing Machine Manufacturer in Maharashtra',
     'Automatic Pouch Packing Machine Supplier in Maharashtra',

@@ -20,9 +20,9 @@ export default function ContactPage() {
       >
         <div className="about-hero-inner">
           <nav className="about-breadcrumb" aria-label="Breadcrumb">
-            <Link href="/">Home</Link> <span>/</span> <span>Contact Us</span>
+            <Link href="/">Home</Link> <span>/</span> <span>Contact Bhawani Machines for Packaging Machinery Quotes</span>
           </nav>
-          <h1 className="about-hero-heading">Contact Us</h1>
+          <h1 className="about-hero-heading">Contact Bhawani Machines for Packaging Machinery Quotes</h1>
           <p className="about-hero-desc">
             Reach out to our experts for inquiries, support, or custom industrial machinery solutions.
           </p>

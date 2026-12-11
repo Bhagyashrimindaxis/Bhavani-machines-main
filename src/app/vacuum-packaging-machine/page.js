@@ -31,9 +31,9 @@ export default function VacuumPackagingMachinePage() {
       <section className="product-header-section bg-light" style={{ padding: '4rem 0', borderBottom: '1px solid #eaeaea' }}>
         <div className="container">
           <div className="breadcrumbs" style={{ fontSize: '0.9rem', color: '#666', marginBottom: '1rem' }}>
-            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Vacuum Packaging Machine</span>
+            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Single Chamber Vacuum Packaging Machine (DZ-260)</span>
           </div>
-          <h1 className="section-title text-center" style={{ margin: '0', fontSize: '2.5rem' }}>Vacuum Packaging Machine</h1>
+          <h1 className="section-title text-center" style={{ margin: '0', fontSize: '2.5rem' }}>Single Chamber Vacuum Packaging Machine (DZ-260)</h1>
           <p style={{ color: 'var(--text-light)', fontSize: '1.1rem', marginTop: '10px' }}>Single Chamber DZ Series</p>
         </div>
       </section>
