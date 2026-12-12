@@ -27,7 +27,7 @@ export default function FloatingButtons() {
   return (
     <>
       <div className="floating-buttons-container">
-        <a href="mailto:info@bhawanimachines.com" className="float-btn email-btn" aria-label="Email Us" title="Email Us">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@bhawanimachines.com" target="_blank" rel="noopener noreferrer" className="float-btn email-btn" aria-label="Email Us" title="Email Us">
           <i className="fas fa-envelope"></i>
         </a>
 

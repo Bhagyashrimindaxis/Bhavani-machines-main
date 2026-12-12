@@ -131,7 +131,7 @@ export default function Navbar() {
     <>
       <header className="header-wrapper">
         <div className="topbar">
-          <div className="header-container topbar-container">
+          <div className="header-container topbar-container topbar-desktop-only">
             <div className="topbar-left">
               <a 
                 href="tel:+917038300451" 
@@ -152,19 +152,42 @@ export default function Navbar() {
                 <span>info@bhawanimachines.com</span>
               </a>
             </div>
-            <div className="topbar-middle">
-              <span className="topbar-tagline">
-                Reliable Machines <span className="tagline-divider">|</span> Better Productivity <span className="tagline-divider">|</span> A Stronger Tomorrow
-              </span>
-            </div>
             <div className="topbar-right">
               <span><i className="fas fa-map-marker-alt topbar-icon"></i> Pune, Maharashtra - 411046</span>
               <div className="topbar-social">
-                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i className="fab fa-facebook-f"></i></a>
-                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fab fa-instagram"></i></a>
-                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i className="fab fa-linkedin-in"></i></a>
-                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i className="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/bhawani_machines?stkn=Z25wcDc1cnp1ZDcx" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/@bhawani_machines?si=mz7ZdAF5TyRzqIkL" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i className="fab fa-youtube"></i></a>
               </div>
+            </div>
+          </div>
+
+          <div className="topbar-mobile-marquee">
+            <div className="topbar-mobile-track">
+              {[0, 1].map((dup) => (
+                <div className="topbar-mobile-group" key={dup} aria-hidden={dup === 1}>
+                  <a href="tel:+917038300451" className="topbar-link">
+                    <i className="fas fa-phone topbar-icon"></i>
+                    <span>+91 7038300451</span>
+                  </a>
+                  <a
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=info@bhawanimachines.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="topbar-link"
+                  >
+                    <i className="fas fa-envelope topbar-icon"></i>
+                    <span>info@bhawanimachines.com</span>
+                  </a>
+                  <span className="topbar-link">
+                    <i className="fas fa-map-marker-alt topbar-icon"></i>
+                    <span>Pune, Maharashtra - 411046</span>
+                  </span>
+                  <div className="topbar-social">
+                    <a href="https://www.instagram.com/bhawani_machines?stkn=Z25wcDc1cnp1ZDcx" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fab fa-instagram"></i></a>
+                    <a href="https://youtube.com/@bhawani_machines?si=mz7ZdAF5TyRzqIkL" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i className="fab fa-youtube"></i></a>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </div>

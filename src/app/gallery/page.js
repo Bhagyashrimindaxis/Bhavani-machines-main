@@ -459,7 +459,7 @@ export default function GalleryPage() {
           <div className="gallery-breadcrumb" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', fontSize: '0.9rem', color: 'rgba(255,255,255,0.7)', marginBottom: '1rem' }}>
             <Link href="/" style={{ color: 'rgba(255,255,255,0.85)', textDecoration: 'none' }}>Home</Link>
             <i className="fas fa-chevron-right" style={{ fontSize: '0.75rem' }}></i>
-            <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Packaging Machine Gallery: Sealers, Fillers, Strappers &amp; Coders</span>
+            <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Gallery</span>
           </div>
           <span style={{ display: 'inline-block', background: 'rgba(230, 0, 0, 0.15)', color: '#ff6b6b', border: '1px solid rgba(230, 0, 0, 0.35)', fontSize: '0.75rem', fontWeight: '700', letterSpacing: '2px', padding: '0.35rem 1rem', borderRadius: '50px', marginBottom: '1rem' }}>
             Industrial Equipment Showcase

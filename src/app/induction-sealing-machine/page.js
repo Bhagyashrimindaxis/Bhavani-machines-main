@@ -31,7 +31,7 @@ export default function ManualInductionSealingMachinePage() {
       <section className="product-header-section bg-light" style={{ padding: '4rem 0', borderBottom: '1px solid #eaeaea' }}>
         <div className="container">
           <div className="breadcrumbs" style={{ fontSize: '0.9rem', color: '#666', marginBottom: '1rem' }}>
-            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Manual Induction Sealing Machine (DGYF-200 &amp; DGYF-600C)</span>
+            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Induction Sealing Machine</span>
           </div>
           <h1 className="section-title text-center" style={{ margin: '0', fontSize: '2.5rem' }}>Manual Induction Sealing Machine (DGYF-200 &amp; DGYF-600C)</h1>
           <p style={{ color: 'var(--text-light)', fontSize: '1.1rem', marginTop: '10px' }}>DGYF-200 & DGYF-600C</p>

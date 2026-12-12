@@ -7,7 +7,7 @@ export default function RibbonCodingMachinePage() {
       <section className="product-header-section bg-light" style={{ padding: '4rem 0', borderBottom: '1px solid #eaeaea' }}>
         <div className="container">
           <div className="breadcrumbs" style={{ fontSize: '0.9rem', color: '#666', marginBottom: '1rem' }}>
-            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Online Ribbon Coding Machine (HP-241G)</span>
+            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Coding Machine</span>
           </div>
           <h1 className="section-title text-center" style={{ margin: '0', fontSize: '2.5rem' }}>Online Ribbon Coding Machine (HP-241G)</h1>
           <p style={{ color: 'var(--text-light)', fontSize: '1.1rem', marginTop: '10px' }}>Models HP-241G 400, 500, and 600</p>

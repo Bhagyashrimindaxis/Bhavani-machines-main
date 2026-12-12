@@ -35,7 +35,7 @@ export default function AboutPage() {
       >
         <div className="about-hero-inner">
           <nav className="about-breadcrumb">
-            <Link href="/">Home</Link> <span>/</span> <span>About Bhawani Machines: Packaging Machinery Makers Since 2021</span>
+            <Link href="/">Home</Link> <span>/</span> <span>About Us</span>
           </nav>
           <h1 className="about-hero-heading">About Bhawani Machines: Packaging Machinery Makers Since 2021</h1>
           <p className="about-hero-desc">

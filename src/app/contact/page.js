@@ -20,7 +20,7 @@ export default function ContactPage() {
       >
         <div className="about-hero-inner">
           <nav className="about-breadcrumb" aria-label="Breadcrumb">
-            <Link href="/">Home</Link> <span>/</span> <span>Contact Bhawani Machines for Packaging Machinery Quotes</span>
+            <Link href="/">Home</Link> <span>/</span> <span>Contact Us</span>
           </nav>
           <h1 className="about-hero-heading">Contact Bhawani Machines for Packaging Machinery Quotes</h1>
           <p className="about-hero-desc">
@@ -85,10 +85,8 @@ export default function ContactPage() {
               <div className="contact-social-section" style={{ marginTop: '2rem', paddingTop: '1.5rem', borderTop: '1px solid #eef2f6' }}>
                 <h4 style={{ fontSize: '1rem', marginBottom: '0.8rem', color: 'var(--secondary-color)', fontWeight: '600' }}>Connect With Us</h4>
                 <div className="contact-social-links" style={{ display: 'flex', gap: '12px' }}>
-                  <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="contact-social-icon"><i className="fab fa-facebook-f"></i></a>
-                  <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="contact-social-icon"><i className="fab fa-instagram"></i></a>
-                  <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="contact-social-icon"><i className="fab fa-linkedin-in"></i></a>
-                  <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="contact-social-icon"><i className="fab fa-youtube"></i></a>
+                  <a href="https://www.instagram.com/bhawani_machines?stkn=Z25wcDc1cnp1ZDcx" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="contact-social-icon"><i className="fab fa-instagram"></i></a>
+                  <a href="https://youtube.com/@bhawani_machines?si=mz7ZdAF5TyRzqIkL" target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="contact-social-icon"><i className="fab fa-youtube"></i></a>
                 </div>
               </div>
             </div>

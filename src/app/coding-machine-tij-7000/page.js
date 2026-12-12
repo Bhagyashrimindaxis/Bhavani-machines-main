@@ -7,7 +7,7 @@ export default function ThermalInkjetPrinter7000Page() {
       <section className="product-header-section bg-light" style={{ padding: '4rem 0', borderBottom: '1px solid #eaeaea' }}>
         <div className="container">
           <div className="breadcrumbs" style={{ fontSize: '0.9rem', color: '#666', marginBottom: '1rem' }}>
-            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Thermal Inkjet Printer 7000 Series (QM-7001 &amp; QM-7002)</span>
+            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Coding Machine</span>
           </div>
           <h1 className="section-title text-center" style={{ margin: '0', fontSize: '2.5rem' }}>Thermal Inkjet Printer 7000 Series (QM-7001 &amp; QM-7002)</h1>
           <p style={{ color: 'var(--text-light)', fontSize: '1.1rem', marginTop: '10px' }}>Models QM-7001 and QM-7002</p>

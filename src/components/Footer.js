@@ -1,24 +1,32 @@
+'use client';
+
 import React from 'react';
 import Link from 'next/link';
 
 export default function Footer() {
+  const handleLogoClick = (e) => {
+    if (typeof window !== 'undefined' && window.location.pathname === '/') {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
+
   return (
     <footer className="footer">
       <div className="container footer-container">
         
         {/* Column 1: Brand & SEO */}
         <div className="footer-col footer-brand">
-          <Link href="/" className="footer-logo">
+          <Link href="/" className="footer-logo" onClick={handleLogoClick}>
             <img src="/logo-01.webp" alt="Bhawani Machines Logo" title="Bhawani Machines Logo" />
           </Link>
           <p className="seo-description">
             Bhawani Machines is a leading manufacturer of premium Industrial Food Processing and Packaging Machinery in Pune, India. We deliver reliable and customized plant solutions.
           </p>
-          <div className="footer-social">
-            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i className="fab fa-facebook-f"></i></a>
-            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fab fa-instagram"></i></a>
-            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i className="fab fa-linkedin-in"></i></a>
-            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i className="fab fa-youtube"></i></a>
+          <div className="footer-social" style={{ alignItems: 'center' }}>
+            <span style={{ color: '#ffffff', fontWeight: 600, fontSize: '0.95rem', marginRight: '4px' }}>Follow US :</span>
+            <a href="https://www.instagram.com/bhawani_machines?stkn=Z25wcDc1cnp1ZDcx" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fab fa-instagram"></i></a>
+            <a href="https://youtube.com/@bhawani_machines?si=mz7ZdAF5TyRzqIkL" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i className="fab fa-youtube"></i></a>
           </div>
         </div>
 
@@ -27,13 +35,12 @@ export default function Footer() {
           <h4>Quick Links</h4>
           <nav aria-label="Footer Navigation">
             <ul>
-              <li><Link href="/"><i className="fas fa-angle-right"></i> Home</Link></li>
-              <li><Link href="/about"><i className="fas fa-angle-right"></i> About Us</Link></li>
-              <li><Link href="/customer-reviews"><i className="fas fa-angle-right"></i> Customer Reviews</Link></li>
-              <li><Link href="/products"><i className="fas fa-angle-right"></i> Products</Link></li>
-              <li><Link href="/gallery"><i className="fas fa-angle-right"></i> Gallery</Link></li>
-              <li><Link href="/contact"><i className="fas fa-angle-right"></i> Contact Us</Link></li>
-              <li><Link href="/contact"><i className="fas fa-angle-right"></i> Get a Quote</Link></li>
+              <li><Link href="/">Home</Link></li>
+              <li><Link href="/about">About Us</Link></li>
+              <li><Link href="/customer-reviews">Customer Reviews</Link></li>
+              <li><Link href="/products">Products</Link></li>
+              <li><Link href="/gallery">Gallery</Link></li>
+              <li><Link href="/contact">Contact Us</Link></li>
             </ul>
           </nav>
         </div>
@@ -68,6 +75,7 @@ export default function Footer() {
               height="200" 
               style={{ border: 0 }} 
               allowFullScreen="" 
+
               loading="lazy" 
               referrerPolicy="strict-origin-when-cross-origin"
               title="Google Maps Location of Bhawani Machines in Pune"

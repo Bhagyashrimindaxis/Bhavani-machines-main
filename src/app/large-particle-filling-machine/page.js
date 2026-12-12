@@ -47,7 +47,7 @@ export default function LargeParticleFillingMachinePage() {
       <section className="product-header-section bg-light" style={{ padding: '4rem 0', borderBottom: '1px solid #eaeaea' }}>
         <div className="container">
           <div className="breadcrumbs" style={{ fontSize: '0.9rem', color: '#666', marginBottom: '1rem' }}>
-            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Floor Standing Particle Filling Machine (GF-1000 to GF-5000)</span>
+            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Floor Standing Type</span>
           </div>
           <h1 className="section-title text-center" style={{ margin: '0', fontSize: '2.5rem' }}>Floor Standing Particle Filling Machine (GF-1000 to GF-5000)</h1>
           <p style={{ color: 'var(--text-light)', fontSize: '1.1rem', marginTop: '10px' }}>High Capacity Models: GF-1000, GF-1000D, GF-5000, GF-C1000</p>

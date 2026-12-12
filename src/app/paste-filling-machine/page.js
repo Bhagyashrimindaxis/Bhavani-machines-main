@@ -8,7 +8,7 @@ export default function PasteFillingMachinePage() {
       <section className="product-header-section bg-light" style={{ padding: '4rem 0', borderBottom: '1px solid #eaeaea' }}>
         <div className="container">
           <div className="breadcrumbs" style={{ fontSize: '0.9rem', color: '#666', marginBottom: '1rem' }}>
-            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Pneumatic Paste Filling Machine (G1WG Series)</span>
+            <Link href="/">Home</Link> &gt; <span style={{ color: 'var(--primary-color)', fontWeight: '600' }}>Paste Type</span>
           </div>
           <h1 className="section-title text-center" style={{ margin: '0', fontSize: '2.5rem' }}>Pneumatic Paste Filling Machine (G1WG Series)</h1>
           <p style={{ color: 'var(--text-light)', fontSize: '1.1rem', marginTop: '10px' }}>Pneumatic Piston Filler - G1WG Series</p>

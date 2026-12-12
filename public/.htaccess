@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Force HTTPS and redirect www to non-www (https://bhawanimachines.com)
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\.bhawanimachines\.com$ [NC]
+RewriteRule ^(.*)$ https://bhawanimachines.com/$1 [L,R=301]
+
+# Custom 404 page (redirects unknown URLs to home page)
+ErrorDocument 404 /404.html
+

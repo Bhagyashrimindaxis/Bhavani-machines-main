@@ -27,11 +27,24 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        <meta name="robots" content="index, follow" />
-        <meta name="revisit-after" content="7 days" />
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap" />
         <PageJsonLd />
+        {/* Force non-www HTTPS on production domain */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function () {
+                if (typeof window !== 'undefined') {
+                  var h = window.location.hostname;
+                  if (h === 'www.bhawanimachines.com' || (h === 'bhawanimachines.com' && window.location.protocol === 'http:')) {
+                    window.location.replace('https://bhawanimachines.com' + window.location.pathname + window.location.search + window.location.hash);
+                  }
+                }
+              })();
+            `,
+          }}
+        />
         {/* Google tag (gtag.js) */}
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQLX283BPE"></script>
         <script
