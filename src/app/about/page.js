@@ -26,7 +26,7 @@ export default function AboutPage() {
     <div className="about-page">
 
       {/* ── Hero ── */}
-      <section 
+      <section
         className="about-page-hero"
         style={{ backgroundImage: "url('/about-hero-01111.webp')" }}
         role="img"
@@ -97,7 +97,7 @@ export default function AboutPage() {
               <span className="abt-stat-text">Machines Installed</span>
             </div>
             <div className="abt-stat-block">
-              <span className="abt-stat-num">300+</span>
+              <span className="abt-stat-num">500+</span>
               <span className="abt-stat-text">Satisfied Clients</span>
             </div>
             <div className="abt-stat-block">
@@ -118,7 +118,7 @@ export default function AboutPage() {
           <div className="text-center abt-animate">
             <span className="abt-label">Our Journey</span>
             <h3 className="abt-heading">Milestones That Define Us</h3>
-            <div className="abt-accent-line" style={{margin: '0 auto 3rem'}}></div>
+            <div className="abt-accent-line" style={{ margin: '0 auto 3rem' }}></div>
           </div>
           <div className="abt-timeline">
             <div className="abt-timeline-line"></div>
@@ -165,10 +165,10 @@ export default function AboutPage() {
       {/* ── Mission & Vision ── */}
       <section className="abt-mv-section">
         <div className="container">
-          <div className="text-center abt-animate" style={{marginBottom: '3rem'}}>
-            <span className="abt-label" style={{color: 'rgba(255,255,255,0.6)'}}>Our Purpose</span>
-            <h3 className="abt-heading" style={{color: 'white'}}>Mission & Vision</h3>
-            <div className="abt-accent-line" style={{margin: '0 auto'}}></div>
+          <div className="text-center abt-animate" style={{ marginBottom: '3rem' }}>
+            <span className="abt-label" style={{ color: 'rgba(255,255,255,0.6)' }}>Our Purpose</span>
+            <h3 className="abt-heading" style={{ color: 'white' }}>Mission & Vision</h3>
+            <div className="abt-accent-line" style={{ margin: '0 auto' }}></div>
           </div>
           <div className="abt-mv-grid">
             <div className="abt-mv-card abt-animate">
@@ -201,7 +201,7 @@ export default function AboutPage() {
           <div className="text-center abt-animate">
             <span className="abt-label">Why Bhawani Machines</span>
             <h3 className="abt-heading">Our Core Values</h3>
-            <div className="abt-accent-line" style={{margin: '0 auto 3rem'}}></div>
+            <div className="abt-accent-line" style={{ margin: '0 auto 3rem' }}></div>
           </div>
           <div className="abt-values-grid">
             <div className="abt-value-card abt-animate">
@@ -239,10 +239,10 @@ export default function AboutPage() {
           <p className="abt-animate">Talk to our experts and discover the right machinery solution for your business.</p>
           <div className="abt-cta-btns abt-animate">
             <Link href="/contact" className="btn btn-primary">
-              Get a Free Consultation <i className="fas fa-arrow-right" style={{marginLeft: '8px'}}></i>
+              Get a Free Consultation <i className="fas fa-arrow-right" style={{ marginLeft: '8px' }}></i>
             </Link>
             <a href="tel:+917038300451" className="btn abt-cta-outline-btn">
-              <i className="fas fa-phone" style={{marginRight: '8px'}}></i> +91 7038300451
+              <i className="fas fa-phone" style={{ marginRight: '8px' }}></i> +91 7038300451
             </a>
           </div>
         </div>
